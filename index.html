@@ -4,19 +4,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Desenvolvimento web focado em performance, UX e conversão. Sites rápidos, modernos e escaláveis.">
-    <meta name="keywords" content="webdesign, desenvolvimento web, ui ux design, site interativo, landing page">
+    <title>Criação de sites e design web | Canedo Web Studio</title>
+    <meta name="description" content="Sites e landing pages sob medida, com design, performance e estratégia. Conheça o trabalho da Canedo para empresas e restaurantes.">
+    <link rel="canonical" href="https://canedoweb.vercel.app/">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Canedo Web Studio">
+    <meta property="og:title" content="Criação de sites e design web | Canedo Web Studio">
+    <meta property="og:description" content="Sites e landing pages sob medida, com design, performance e estratégia. Conheça o trabalho da Canedo para empresas e restaurantes.">
+    <meta property="og:url" content="https://canedoweb.vercel.app/">
+    <meta property="og:image" content="https://canedoweb.vercel.app/assets/img/Frame%201%20%281%29.webp">
+    <meta property="og:image:alt" content="Projeto de site no portfólio da Canedo Web Studio">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Criação de sites e design web | Canedo Web Studio">
+    <meta name="twitter:description" content="Sites e landing pages sob medida, com design, performance e estratégia. Conheça o trabalho da Canedo para empresas e restaurantes.">
+    <meta name="twitter:image" content="https://canedoweb.vercel.app/assets/img/Frame%201%20%281%29.webp">
+    <meta name="theme-color" content="#07090e">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://canedoweb.vercel.app/#studio",
+      "name": "Canedo Web Studio",
+      "url": "https://canedoweb.vercel.app/",
+      "sameAs": [
+        "https://www.instagram.com/canedo_webstudio/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://canedoweb.vercel.app/#enzo",
+      "name": "Enzo",
+      "url": "https://canedoweb.vercel.app/#sobre",
+      "worksFor": {
+        "@id": "https://canedoweb.vercel.app/#studio"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://canedoweb.vercel.app/#website",
+      "url": "https://canedoweb.vercel.app/",
+      "name": "Canedo Web Studio",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://canedoweb.vercel.app/#studio"
+      }
+    }
+  ]
+}
+    </script>
     <link rel="stylesheet" href="style.css">
-    <link rel="preload" href="/fonts/ClashDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/clash-display-font-1768824553-0/ClashDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap"
         rel="stylesheet">
     <link rel="shortcut icon" href="assets/icons/logo fase 1 forma 3 svg.svg" type="image/x-icon">
     <link rel="preload" as="style" href="https://unpkg.com/kursor/dist/kursor.css" onload="this.rel='stylesheet'">
     <script src="https://unpkg.com/kursor/dist/kursor.js" defer></script>
-    <script src="https://unpkg.com/kursor"></script>
-    <title>Canedo | Desenvolvimento e Design Web</title>
 </head>
 
 <body>
@@ -28,7 +74,15 @@
                 <div class="header">
 
                     <div class="header-esq">
-                        <div class="logo"><a href="#home" class="split-logo">Canedo</a></div>
+                        <div class="logo">
+                            <a href="#home" class="logo-brand" data-magnetic="0.18">
+                                <span class="logo-avatar">
+                                    <img src="assets/img/canedo-portrait.jpg" alt="Enzo Canedo">
+                                    <span class="logo-dot" aria-hidden="true"></span>
+                                </span>
+                                <span class="split-logo">Canedo Web</span>
+                            </a>
+                        </div>
                     </div>
 
                     <div class="header-dir">
@@ -49,10 +103,10 @@
                         <a href="https://wa.link/8yxkuj" class="btn btn-port hero-btn"><span>Solicitar
                                 orçamento</span><img
                                 src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApklEQVR4nO3YsQ1CMQyEYcMCIGjZX0xAgxiA4gEFHSv4LskEQZHYgOLF1n1SBvgLJ1bMRERERERmRPJM8kJyZ5EBWEh2kvfQMe5+AvAZMSOq1nqwqDxxzEMxs8a01o4WVeaYp2LSxvTeNwBev1d4tQNgKaXs/wnZjsELH7IWzzAnnuEadkVMIsW+5RnWeVfEJFJEDCTfKT4fANxIXkNHiIiIiIiF8wVo5ml5T/IvBAAAAABJRU5ErkJggg=="
-                                alt="right--v1"></a>
-                        <a href="#sobre" class="btn btn-contato hero-btn"></span>saiba mais</span><img
+                                alt=""></a>
+                        <a href="#sobre" class="btn btn-contato hero-btn"><span>saiba mais</span><img
                                 src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApklEQVR4nO3YsQ1CMQyEYcMCIGjZX0xAgxiA4gEFHSv4LskEQZHYgOLF1n1SBvgLJ1bMRERERERmRPJM8kJyZ5EBWEh2kvfQMe5+AvAZMSOq1nqwqDxxzEMxs8a01o4WVeaYp2LSxvTeNwBev1d4tQNgKaXs/wnZjsELH7IWzzAnnuEadkVMIsW+5RnWeVfEJFJEDCTfKT4fANxIXkNHiIiIiIiF8wVo5ml5T/IvBAAAAABJRU5ErkJggg=="
-                                alt="right--v1"></a>
+                                alt=""></a>
 
                     </div>
                 </div>
@@ -64,13 +118,13 @@
             <div class="img-logo"><img src="assets/icons/logo fase 1 forma 3 svg.svg" alt=""></div>
             <h3><a href="#home" id="a-menu">Canedo</a></h3>
             <ul>
-                <li><a href="https://wa.link/8yxkuj" target="_blank" class="btn menu-btn especialista-nav"></span>Fale
+                <li><a href="https://wa.link/8yxkuj" target="_blank" rel="noopener" class="btn menu-btn especialista-nav"><span>Fale
                         comigo</span><img
                             src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAnklEQVR4nO3Yuw1CMRBEUUPuGbyk9C8qIEEU8AI+ARnFgCzogODZq3skF3CDtVcuBQAAABiR7aPtU2vNZWaSrrbftpepYyLiYPvVY3qUpCizisQxN2JGjam17susMsfcickcs5H0+L3Cqx19N4HdPyHbPngZQlYRGeYkMlzDQcQgUuxbkWGdDyIGkSKik/RM8fkg6WL7PHUEAAAAynQ+xg6dJvHD4YMAAAAASUVORK5CYII="
-                            alt="right--v1"></a> </li>
-                <li><a href="" target="_blank" class="btn menu-btn menu-btn-second"><span>Links úteis</span><img
+                            alt=""></a> </li>
+                <li><a href="linkbio.html" class="btn menu-btn menu-btn-second"><span>Links úteis</span><img
                             src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAnklEQVR4nO3Yuw1CMRBEUUPuGbyk9C8qIEEU8AI+ARnFgCzogODZq3skF3CDtVcuBQAAABiR7aPtU2vNZWaSrrbftpepYyLiYPvVY3qUpCizisQxN2JGjam17susMsfcickcs5H0+L3Cqx19N4HdPyHbPngZQlYRGeYkMlzDQcQgUuxbkWGdDyIGkSKik/RM8fkg6WL7PHUEAAAAynQ+xg6dJvHD4YMAAAAASUVORK5CYII="
-                            alt="right--v1"></a></li>
+                            alt=""></a></li>
             </ul>
         </nav>
 
@@ -79,15 +133,10 @@
                 <div class="sobre-fundo fundo">
                     <div class="sobre-cima">
                         <p class="sobre-txt-cima split-txt"><img class="seta"
-                                src="assets/icons/arrow-bottom-right-svgrepo-com.svg" alt="">Sou desenvolvedor e
-                            designer web, especializado na criação de sites estratégicos,
-                            landing pages e soluções digitais focadas em resultado através do método de desenvolvimento que eu gosto de chamar
-                            de Flow.</p>
+                                src="assets/icons/arrow-bottom-right-svgrepo-com.svg" alt="">Eu ajudo empresas a conquistar mais clientes, transformando sua presença na internet em uma ferramenta que atrai, gera confiança e facilita as vendas.</p>
                     </div>
                     <div class="sobre-baixo">
-                        <p class="sobre-txt-baixo split-txt"> Usando esse método, eu crio ativos
-                            digitais sob medida — combinando design, tecnologia e estratégia para transformar tráfego em
-                            clientes e fortalecer a presença online da sua empresa de forma fluida e eficiente.</p>
+                        <p class="sobre-txt-baixo split-txt">Sou Enzo, desenvolvedor e designer web. Crio sites e landing pages sob medida, combinando design, performance e estratégia. Meu foco são restaurantes e negócios de alimentação, com projetos também para outros setores.</p>
                     </div>
 
 
@@ -106,46 +155,45 @@
 
 
                             <div class="projeto-card"><a href="https://canedodev.github.io/Clarify/"><img
-                                        src="assets/img/clarifyimg.webp" alt="Projeto 7"></a></div>
+                                        src="assets/img/clarifyimg.webp" alt="Clarify: projeto de interface web"></a></div>
 
                             <div class="projeto-card"><a href="https://portifolio-matheus-fotografo.vercel.app/"><img
-                                        src="assets/img/iPhone 16 - 1.webp" alt="Projeto 7"></a></div>
+                                        src="assets/img/iPhone 16 - 1.webp" alt="Portfólio do fotógrafo Matheus no celular"></a></div>
 
                             <div class="projeto-card"><a href="https://pizzarialabellapetropolis.com.br/" rel="noopener" target="_blank"><img
                                         src="assets/img/labellaprojeotbanner.webp" alt="Pizzaria La Bella"></a></div>
 
                             <div class="projeto-card"><a href="paginas/prime.html" rel="noopener"><img
-                                        src="assets/img/Frame 1 (4).webp" alt="Projeto 4"></a></div>
+                                        src="assets/img/Frame 1 (4).webp" alt="Prime: projeto de landing page"></a></div>
 
                             <div class="projeto-card"><a href="/paginas/tempus.html" rel="noopener"><img
-                                        src="assets/img/Frame 1 (5).webp" alt="Projeto 5"></a></div>
+                                        src="assets/img/Frame 1 (5).webp" alt="Tempus: projeto de e-commerce"></a></div>
 
                             <div class="projeto-card"><a href="paginas/ecommerce.html"><img
-                                        src="assets/img/Frame 1 (6).webp" alt="Projeto 6"></a></div>
+                                        src="assets/img/Frame 1 (6).webp" alt="Estudo de e-commerce inspirado na Nike"></a></div>
 
                             <div class="projeto-card"><a href="https://canedodev.github.io/Hamburgersite/"><img
-                                        src="assets/img/Frame 1 (8).webp" alt="Projeto 8"></a></div>
+                                        src="assets/img/Frame 1 (8).webp" alt="Projeto de site para hamburgueria"></a></div>
 
                             <div class="projeto-card"><a href="paginas/hidromel.html"><img
-                                        src="assets/img/Frame 1 (7).webp" alt="Projeto 9"></a></div>
+                                        src="assets/img/Frame 1 (7).webp" alt="Skal: galeria de hidroméis"></a></div>
 
                             <div class="projeto-card"><a href="paginas/engelux.html"><img
-                                        src="assets/img/Frame 1 (9).webp" alt="Projeto 10"></a></div>
+                                        src="assets/img/Frame 1 (9).webp" alt="Engelux: projeto de site institucional"></a></div>
 
                             <div class="projeto-card"><a href="/paginas/kaze.html" rel="noopener"><img
-                                        src="assets/img/Frame 1 (2).webp" alt="Projeto 3"></a></div>
+                                        src="assets/img/Frame 1 (2).webp" alt="Kaze: projeto de landing page"></a></div>
                         </div>
                     </div>
                 </div>
             </section>
-
 
             <div class="div-pai">
                 <section id="servicos" class="servicos">
                     <div class="servicos-fundo fundo">
                         <div class="servicos-titulo">
                             <h2 class="split-h2 h2-servicos"><img class="seta"
-                                    src="assets/icons/arrow-bottom-right-svgrepo-com.svg" alt="">Método Flow</h2>
+                                    src="assets/icons/arrow-bottom-right-svgrepo-com.svg" alt="">Como eu trabalho</h2>
                         </div>
                         <div class="section pin-section">
                             <div class="content">
@@ -166,9 +214,9 @@
                                             <p>Não trabalho como uma agência tradicional. Cada projeto é tratado como um
                                                 sistema único, pensado do zero para resolver um problema específico e
                                                 gerar impacto real no seu negócio.</p>
-                                            <a href="#servicos" class="btn"><span>Fale diretamente comigo</span><img
+                                            <a href="https://wa.link/8yxkuj" class="btn"><span>Fale diretamente comigo</span><img
                                                     src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApklEQVR4nO3YsQ1CMQyEYcMCIGjZX0xAgxiA4gEFHSv4LskEQZHYgOLF1n1SBvgLJ1bMRERERERmRPJM8kJyZ5EBWEh2kvfQMe5+AvAZMSOq1nqwqDxxzEMxs8a01o4WVeaYp2LSxvTeNwBev1d4tQNgKaXs/wnZjsELH7IWzzAnnuEadkVMIsW+5RnWeVfEJFJEDCTfKT4fANxIXkNHiIiIiIiF8wVo5ml5T/IvBAAAAABJRU5ErkJggg=="
-                                                    alt="right--v1"></a>
+                                                    alt=""></a>
                                         </div>
                                     </div>
                                     <div class="slide center">
@@ -178,9 +226,9 @@
                                             <p>Não uso templates, temas prontos ou soluções genéricas. Cada site é
                                                 desenhado e desenvolvido sob medida, respeitando o contexto, os
                                                 objetivos e a identidade da sua marca.</p>
-                                            <a href="#servicos" class="btn"><span>Fale diretamente comigo</span><img
+                                            <a href="https://wa.link/8yxkuj" class="btn"><span>Fale diretamente comigo</span><img
                                                     src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApklEQVR4nO3YsQ1CMQyEYcMCIGjZX0xAgxiA4gEFHSv4LskEQZHYgOLF1n1SBvgLJ1bMRERERERmRPJM8kJyZ5EBWEh2kvfQMe5+AvAZMSOq1nqwqDxxzEMxs8a01o4WVeaYp2LSxvTeNwBev1d4tQNgKaXs/wnZjsELH7IWzzAnnuEadkVMIsW+5RnWeVfEJFJEDCTfKT4fANxIXkNHiIiIiIiF8wVo5ml5T/IvBAAAAABJRU5ErkJggg=="
-                                                    alt="right--v1"></a>
+                                                    alt=""></a>
                                         </div>
                                     </div>
                                     <div class="slide center">
@@ -190,21 +238,19 @@
                                             <p>Cada site é estruturado para orientar o usuário, reduzir fricções e
                                                 conduzir à ação. Organização, hierarquia visual e interações são
                                                 pensadas para aumentar clareza, engajamento e conversão.</p>
-                                            <a href="#servicos" class="btn"><span>Fale diretamente comigo</span><img
+                                            <a href="https://wa.link/8yxkuj" class="btn"><span>Fale diretamente comigo</span><img
                                                     src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApklEQVR4nO3YsQ1CMQyEYcMCIGjZX0xAgxiA4gEFHSv4LskEQZHYgOLF1n1SBvgLJ1bMRERERERmRPJM8kJyZ5EBWEh2kvfQMe5+AvAZMSOq1nqwqDxxzEMxs8a01o4WVeaYp2LSxvTeNwBev1d4tQNgKaXs/wnZjsELH7IWzzAnnuEadkVMIsW+5RnWeVfEJFJEDCTfKT4fANxIXkNHiIiIiIiF8wVo5ml5T/IvBAAAAABJRU5ErkJggg=="
-                                                    alt="right--v1"></a>
+                                                    alt=""></a>
                                         </div>
                                     </div>
                                     <div class="slide center">
                                         <img src="assets/icons/growth-grow-gardening-plant-svgrepo-com.svg" alt="" />
                                         <div class="txt-slide">
-                                            <h3 class="ponto-especial">Escalabilidade<br>Flow<span>✦</span></h3>
-                                            <p>Após o lançamento, acompanho a evolução do projeto com base em dados
-                                                reais e testes contínuos, ajustando cada detalhe para escalar conversão
-                                                e performance de forma consistente.</p>
-                                            <a href="#servicos" class="btn"><span>Fale diretamente comigo</span><img
+                                            <h3 class="ponto-especial">Evolução<br>do projeto<span>✦</span></h3>
+                                            <p>O lançamento é um ponto de partida. Quando o escopo inclui acompanhamento, as próximas melhorias são definidas com dados reais, objetivos do negócio e prioridades combinadas.</p>
+                                            <a href="https://wa.link/8yxkuj" class="btn"><span>Fale diretamente comigo</span><img
                                                     src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApklEQVR4nO3YsQ1CMQyEYcMCIGjZX0xAgxiA4gEFHSv4LskEQZHYgOLF1n1SBvgLJ1bMRERERERmRPJM8kJyZ5EBWEh2kvfQMe5+AvAZMSOq1nqwqDxxzEMxs8a01o4WVeaYp2LSxvTeNwBev1d4tQNgKaXs/wnZjsELH7IWzzAnnuEadkVMIsW+5RnWeVfEJFJEDCTfKT4fANxIXkNHiIiIiIiF8wVo5ml5T/IvBAAAAABJRU5ErkJggg=="
-                                                    alt="right--v1"></a>
+                                                    alt=""></a>
                                         </div>
                                     </div>
                                 </div>
@@ -219,24 +265,24 @@
                         <div class="contato-botoes">
                             <ul>
                                 <li>
-                                    <a href="https://wa.link/8yxkuj" target="_blank"
-                                        class="btn btn-contato contato-btn contato-first"></span>Solicitar
+                                    <a href="https://wa.link/8yxkuj" target="_blank" rel="noopener"
+                                        class="btn btn-contato contato-btn contato-first"><span>Solicitar
                                         análise</span><img
                                             src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApklEQVR4nO3YsQ1CMQyEYcMCIGjZX0xAgxiA4gEFHSv4LskEQZHYgOLF1n1SBvgLJ1bMRERERERmRPJM8kJyZ5EBWEh2kvfQMe5+AvAZMSOq1nqwqDxxzEMxs8a01o4WVeaYp2LSxvTeNwBev1d4tQNgKaXs/wnZjsELH7IWzzAnnuEadkVMIsW+5RnWeVfEJFJEDCTfKT4fANxIXkNHiIiIiIiF8wVo5ml5T/IvBAAAAABJRU5ErkJggg=="
-                                            alt="right--v1"></a>
+                                            alt=""></a>
                                 </li>
                                 <li>
                                     <a href="https://wa.me/5524988100625?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank"
-                                        class="btn btn-contato contato-btn zap"></span>Tirar dúvidas via
+                                        class="btn btn-contato contato-btn zap"><span>Tirar dúvidas via
                                         whatsapp</span><img
                                             src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAC0UlEQVR4nO1WW4hNYRTeLpNyLyIluRRGyJMHiVxKvLrGyIMmDx6Qy0h5kvAg84pkHjUiMiTNAylyeUVMPKjTuez1ff85Z5CZmF8ra0+705mz957xouar3Tnt/a+1vrX+dQuCUYwiA0ql0hwAh0h2kfxAskryO4Aekk+cc0edcwuCf41KpTKD5EUAP0n6Rg+A3yQ7y+Xywn9i3Dm3EYBEygE8EJGDAJZXq9WZJKeJSDPJfWoYQL+R+SYi20dknOT+SCGAbpIrkmTK5fIiAHdMZgDAieEaXw+gz7y55L0fm0UewEmL2EDmSDjnpgMomvHLWcnHSUTXQXJeakGSF0zwufd+nL7TX1N4Jks0ANy16+hIJRCG4RQrLQ3d6hips7FM35aWgOVEP4Bfzrn5aRjviryPvyeZj5VbV1oCJttpckfSEOgwLwez13s/pqYH/PDej89AoMXkHqch8EwPO+c21Sh5GREQkWNBBlifUKd60hD4ZEaaa97vjuXAlqxVFVVDGgKf9XAYhkvqfLtnir6KyNyMrVzlKomHSb6yK9hQ+01EptoQUmXv4iT1P8nTaqyOzpUm8z4NgesW5rYGZfXFFGq5tpVKpcXR1ZHstc45mKQAWk3n/UQCAPaYotcJY/lto4mo/STm1EN735pIIJ/PTyJZNmXrhjrnvW9S76NJWfPcjs4551bZTOgrFAqzEwkoAJyLJmCQAO/9BBHZQfIqyVskD0Tht/b91HS1B2kB4FSm/j0EdJCZnlB3hywEui2Ue4djWD3XDcqM99erqCGRy+UmatvVe+vt7Z0VhuFSkocB3GyUEzHya6KuaftESyb2ALbGhHN1MvyN1ruuakpORJaJyGZNSJIvYmcLJNdmMq4AcKXGYGi7XjsAl7SUWm84r00rGA74txM+AnBcSyi+fGiJAthJ8pp6a237ow2wG1oNxWJxcjASeO+bRqRgFP8b/gCoygrz5u75cAAAAABJRU5ErkJggg=="
-                                            alt="whatsapp--v1"></a>
+                                            alt=""></a>
                                 </li>
                             </ul>
                         </div>
                         <div class="redes-link">
                             <ul>
-                                <li><a href="https://www.instagram.com/canedo_webstudio/" class="mensagem-btn"
+                                <li><a href="https://www.instagram.com/canedo_webstudio/" class="mensagem-btn" aria-label="Instagram da Canedo Web Studio"
                                         target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" x="0px"
                                             y="0px" width="48" height="48" viewBox="0 0 48 48" style="fill:#FFFFFF;">
                                             <path
@@ -247,7 +293,7 @@
                                 <li><a href="mailto:canedodeveloper@gmail.com" class="mensagem-btn" target="_blank"
                                         rel="noopener"><img
                                             src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAADEUlEQVR4nO2Zu2sUURTGZ2OIWhhRmzRGEdKlMBJEEBshAS1MIxZB7KxVMIUvsNI6qVQQgiLiE0xrKqP4QP0HFBEFFUF84CPr6ydnPdecvTuzMzuZmawwH4TsnMc937dz59wzSRCUKFGixH8NYD1wFDgFHJbrNuC0QTmdBo4BA82CFwOThOMSsLJQ9kGN0yrgSgQn4bokLOmcBswCZ4AD+vur2l8AmwsUsUVrCr7oDtmvd0U4Cs77ScPq+Ci30fOtAe6o/wdwEOjIUUAHcERrCW4DvV7MAPBJ/UPWcV2NYxGLdwInzW2dBnpyENGjazuckNoRsWMac9Ua36ixTnlIsoXkDGcoQnaF41FDTLzsFMFra/ylxqZbxrsjaF7kt5ZQQKeu4TjcTCikw3FoIJigqEMF2Ad81+sHwLoUIlYDM+b5O24IJuaTWoi53gg8U/MHYFcLIkaAd5r7UrpUME8+9pvubylxrtdPqes3MCFnUsx5NaGxghuyRlwdH8K1mRA5M/Y2ZHlxIfaK9viqhjwC+kLi+tSHxkpOJWkdB+FozrdQIQ7XgBX/Arw43+6NEk80TPr8buPbCbxX33NgU4ovbBlwwScbJmTUHDRPgcFWhGhMN3DRrHlWfxzE1x2zRg2ebVA5oRxHG+KsAVgL3PU7SVIhZs09wGeXA3yTTpcwtwb97Dpkw7aN7Vr6QI6bB3JKH+r6xHhC/Vr4YVwjCRNCYyMZt40kVkiTFtmSkLRgDq6mcBiJiosVor5eHdws8h4aLRqGxlRCvDGibYbGVEL8OMVbYFuQEYCtwCtbICmfaMPCDo3TRQrJY2j8qa1+UWFCMhoad+Q2NAatJv61LQcum7sl7/5Lm6wRekbF1cldiNrdVnN/FHgcMTTK1HAvbGpoCyFFDY2FCclzaCxcSNZD44ILyWJoDNpFSFpQClFkVWC+IC2fUkgbCqmqrSuLAvMFCeroqCOYtUaZXgWHmolpFyFAl/43TXDfOobMEBeLooQkRP3LHbBd1JltFoVbBQiZieFQ1eEzszfUEiVKlCgRpMEfdWdfOaJAFWAAAAAASUVORK5CYII="
-                                            alt="gmail-new">
+                                            alt="Enviar e-mail para a Canedo">
                                     </a>
                             </ul>
                         </div>
@@ -257,16 +303,18 @@
         </main>
     </div>
 
-    <script defer>
-        new kursor({
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+        if (typeof kursor === 'function') new kursor({
             type: 1,
             color: 'rgb(170, 170, 170)',
             removeDefaultCursor: true
-        })
+        });
+        });
     </script>
-    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
     <script defer src="gsap.js"></script>
 </body>
 

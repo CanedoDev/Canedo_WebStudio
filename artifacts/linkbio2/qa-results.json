@@ -1,0 +1,1265 @@
+[
+  {
+    "name": "linkbio-1440x900",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      1440,
+      900
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Seu próximo\nsalto digital.",
+        "href": null,
+        "x": 60,
+        "y": 361,
+        "w": 624,
+        "h": 193,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "controls": [
+      {
+        "tag": "A",
+        "text": "Canedo.\nWEB\nSTUDIO",
+        "href": "index.html",
+        "x": 60,
+        "y": 51,
+        "w": 204,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Pausar motion",
+        "href": null,
+        "x": 1252,
+        "y": 51,
+        "w": 128,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "href": "https://wa.me/5524988100625?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+        "x": 780,
+        "y": 209,
+        "w": 600,
+        "h": 172,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "href": "index.html#projetos",
+        "x": 780,
+        "y": 393,
+        "w": 600,
+        "h": 209,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Do outro lado da tela.\nInstagram · @canedo_webstudio",
+        "href": "https://www.instagram.com/canedo_webstudio/",
+        "x": 780,
+        "y": 613,
+        "w": 600,
+        "h": 104,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Boas ideias começam com um oi.\ncanedodeveloper@gmail.com",
+        "href": "mailto:canedodeveloper@gmail.com",
+        "x": 780,
+        "y": 729,
+        "w": 600,
+        "h": 104,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/img/labellaprojeotbanner.webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/clarifyimg.webp",
+        "loaded": true
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Clash",
+        "status": "loaded"
+      },
+      {
+        "family": "Clash",
+        "status": "loaded"
+      }
+    ],
+    "gsap": "3.13.0",
+    "errors": []
+  },
+  {
+    "name": "keyboard-first",
+    "active": {
+      "tag": "A",
+      "text": "Canedo.\nWEB\nSTUDIO",
+      "outline": "solid"
+    }
+  },
+  {
+    "name": "linkbio-1366x768",
+    "viewport": [
+      1366,
+      768
+    ],
+    "scroll": [
+      1366,
+      768
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Seu próximo\nsalto digital.",
+        "href": null,
+        "x": 57,
+        "y": 298,
+        "w": 592,
+        "h": 183,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "controls": [
+      {
+        "tag": "A",
+        "text": "Canedo.\nWEB\nSTUDIO",
+        "href": "index.html",
+        "x": 57,
+        "y": 50,
+        "w": 204,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Pausar motion",
+        "href": null,
+        "x": 1181,
+        "y": 50,
+        "w": 128,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "href": "https://wa.me/5524988100625?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+        "x": 739,
+        "y": 170,
+        "w": 569,
+        "h": 137,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "href": "index.html#projetos",
+        "x": 739,
+        "y": 318,
+        "w": 569,
+        "h": 166,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Do outro lado da tela.\nInstagram · @canedo_webstudio",
+        "href": "https://www.instagram.com/canedo_webstudio/",
+        "x": 739,
+        "y": 496,
+        "w": 569,
+        "h": 83,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Boas ideias começam com um oi.\ncanedodeveloper@gmail.com",
+        "href": "mailto:canedodeveloper@gmail.com",
+        "x": 739,
+        "y": 591,
+        "w": 569,
+        "h": 83,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/img/labellaprojeotbanner.webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/clarifyimg.webp",
+        "loaded": true
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Clash",
+        "status": "loaded"
+      },
+      {
+        "family": "Clash",
+        "status": "loaded"
+      }
+    ],
+    "gsap": "3.13.0",
+    "errors": []
+  },
+  {
+    "name": "linkbio-1920x1080",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "scroll": [
+      1920,
+      1080
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Seu próximo\nsalto digital.",
+        "href": null,
+        "x": 80,
+        "y": 427,
+        "w": 819,
+        "h": 239,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "controls": [
+      {
+        "tag": "A",
+        "text": "Canedo.\nWEB\nSTUDIO",
+        "href": "index.html",
+        "x": 80,
+        "y": 65,
+        "w": 204,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Pausar motion",
+        "href": null,
+        "x": 1712,
+        "y": 65,
+        "w": 128,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "href": "https://wa.me/5524988100625?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+        "x": 1053,
+        "y": 258,
+        "w": 787,
+        "h": 180,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "href": "index.html#projetos",
+        "x": 1053,
+        "y": 450,
+        "w": 787,
+        "h": 219,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Do outro lado da tela.\nInstagram · @canedo_webstudio",
+        "href": "https://www.instagram.com/canedo_webstudio/",
+        "x": 1053,
+        "y": 682,
+        "w": 787,
+        "h": 110,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Boas ideias começam com um oi.\ncanedodeveloper@gmail.com",
+        "href": "mailto:canedodeveloper@gmail.com",
+        "x": 1053,
+        "y": 803,
+        "w": 787,
+        "h": 110,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/img/labellaprojeotbanner.webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/clarifyimg.webp",
+        "loaded": true
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Clash",
+        "status": "loaded"
+      },
+      {
+        "family": "Clash",
+        "status": "loaded"
+      }
+    ],
+    "gsap": "3.13.0",
+    "errors": []
+  },
+  {
+    "name": "linkbio-390x844",
+    "viewport": [
+      390,
+      844
+    ],
+    "scroll": [
+      390,
+      844
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Seu próximo\nsalto digital.",
+        "href": null,
+        "x": 23,
+        "y": 112,
+        "w": 344,
+        "h": 95,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "controls": [
+      {
+        "tag": "A",
+        "text": "Canedo.\nWEB\nSTUDIO",
+        "href": "index.html",
+        "x": 23,
+        "y": 17,
+        "w": 155,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Pausar motion",
+        "href": null,
+        "x": 254,
+        "y": 17,
+        "w": 113,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "href": "https://wa.me/5524988100625?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+        "x": 23,
+        "y": 318,
+        "w": 344,
+        "h": 128,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "href": "index.html#projetos",
+        "x": 23,
+        "y": 455,
+        "w": 344,
+        "h": 145,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Do outro lado da tela.\nInstagram · @canedo_webstudio",
+        "href": "https://www.instagram.com/canedo_webstudio/",
+        "x": 23,
+        "y": 609,
+        "w": 344,
+        "h": 85,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Boas ideias começam com um oi.\ncanedodeveloper@gmail.com",
+        "href": "mailto:canedodeveloper@gmail.com",
+        "x": 23,
+        "y": 702,
+        "w": 344,
+        "h": 85,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/img/labellaprojeotbanner.webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/clarifyimg.webp",
+        "loaded": true
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Clash",
+        "status": "loaded"
+      },
+      {
+        "family": "Clash",
+        "status": "loaded"
+      }
+    ],
+    "gsap": "3.13.0",
+    "errors": []
+  },
+  {
+    "name": "linkbio-375x667",
+    "viewport": [
+      375,
+      667
+    ],
+    "scroll": [
+      375,
+      667
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Seu próximo\nsalto digital.",
+        "href": null,
+        "x": 18,
+        "y": 93,
+        "w": 339,
+        "h": 84,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "controls": [
+      {
+        "tag": "A",
+        "text": "Canedo.\nWEB\nSTUDIO",
+        "href": "index.html",
+        "x": 18,
+        "y": 10,
+        "w": 155,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Pausar motion",
+        "href": null,
+        "x": 252,
+        "y": 10,
+        "w": 105,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "href": "https://wa.me/5524988100625?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+        "x": 18,
+        "y": 224,
+        "w": 339,
+        "h": 106,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "href": "index.html#projetos",
+        "x": 18,
+        "y": 337,
+        "w": 339,
+        "h": 117,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Do outro lado da tela.\nInstagram · @canedo_webstudio",
+        "href": "https://www.instagram.com/canedo_webstudio/",
+        "x": 18,
+        "y": 462,
+        "w": 339,
+        "h": 77,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Boas ideias começam com um oi.\ncanedodeveloper@gmail.com",
+        "href": "mailto:canedodeveloper@gmail.com",
+        "x": 18,
+        "y": 545,
+        "w": 339,
+        "h": 77,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/img/labellaprojeotbanner.webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/clarifyimg.webp",
+        "loaded": true
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Clash",
+        "status": "loaded"
+      },
+      {
+        "family": "Clash",
+        "status": "loaded"
+      }
+    ],
+    "gsap": "3.13.0",
+    "errors": []
+  },
+  {
+    "name": "linkbio-360x640",
+    "viewport": [
+      360,
+      640
+    ],
+    "scroll": [
+      360,
+      640
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Seu próximo\nsalto digital.",
+        "href": null,
+        "x": 18,
+        "y": 93,
+        "w": 324,
+        "h": 84,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "controls": [
+      {
+        "tag": "A",
+        "text": "Canedo.\nWEB\nSTUDIO",
+        "href": "index.html",
+        "x": 18,
+        "y": 10,
+        "w": 155,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Pausar motion",
+        "href": null,
+        "x": 237,
+        "y": 10,
+        "w": 105,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "href": "https://wa.me/5524988100625?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+        "x": 18,
+        "y": 224,
+        "w": 324,
+        "h": 99,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "href": "index.html#projetos",
+        "x": 18,
+        "y": 330,
+        "w": 324,
+        "h": 109,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Do outro lado da tela.\nInstagram · @canedo_webstudio",
+        "href": "https://www.instagram.com/canedo_webstudio/",
+        "x": 18,
+        "y": 446,
+        "w": 324,
+        "h": 71,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Boas ideias começam com um oi.\ncanedodeveloper@gmail.com",
+        "href": "mailto:canedodeveloper@gmail.com",
+        "x": 18,
+        "y": 524,
+        "w": 324,
+        "h": 71,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/img/labellaprojeotbanner.webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/clarifyimg.webp",
+        "loaded": true
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Clash",
+        "status": "loaded"
+      },
+      {
+        "family": "Clash",
+        "status": "loaded"
+      }
+    ],
+    "gsap": "3.13.0",
+    "errors": []
+  },
+  {
+    "name": "linkbio-320x568",
+    "viewport": [
+      320,
+      568
+    ],
+    "scroll": [
+      320,
+      568
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Seu próximo\nsalto digital.",
+        "href": null,
+        "x": 18,
+        "y": 93,
+        "w": 284,
+        "h": 84,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "controls": [
+      {
+        "tag": "A",
+        "text": "Canedo.\nWEB\nSTUDIO",
+        "href": "index.html",
+        "x": 18,
+        "y": 10,
+        "w": 155,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Pausar motion",
+        "href": null,
+        "x": 197,
+        "y": 10,
+        "w": 105,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "href": "https://wa.me/5524988100625?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+        "x": 18,
+        "y": 224,
+        "w": 284,
+        "h": 79,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "href": "index.html#projetos",
+        "x": 18,
+        "y": 310,
+        "w": 284,
+        "h": 86,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Do outro lado da tela.\nInstagram · @canedo_webstudio",
+        "href": "https://www.instagram.com/canedo_webstudio/",
+        "x": 18,
+        "y": 403,
+        "w": 284,
+        "h": 57,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Boas ideias começam com um oi.\ncanedodeveloper@gmail.com",
+        "href": "mailto:canedodeveloper@gmail.com",
+        "x": 18,
+        "y": 466,
+        "w": 284,
+        "h": 57,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/img/labellaprojeotbanner.webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/clarifyimg.webp",
+        "loaded": true
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Clash",
+        "status": "loaded"
+      },
+      {
+        "family": "Clash",
+        "status": "loaded"
+      }
+    ],
+    "gsap": "3.13.0",
+    "errors": []
+  },
+  {
+    "name": "linkbio-844x390",
+    "viewport": [
+      844,
+      390
+    ],
+    "scroll": [
+      844,
+      390
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Seu próximo\nsalto digital.",
+        "href": null,
+        "x": 23,
+        "y": 143,
+        "w": 366,
+        "h": 108,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "controls": [
+      {
+        "tag": "A",
+        "text": "Canedo.\nWEB\nSTUDIO",
+        "href": "index.html",
+        "x": 23,
+        "y": 7,
+        "w": 147,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Pausar motion",
+        "href": null,
+        "x": 708,
+        "y": 12,
+        "w": 113,
+        "h": 34,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "href": "https://wa.me/5524988100625?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+        "x": 419,
+        "y": 78,
+        "w": 402,
+        "h": 72,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "href": "index.html#projetos",
+        "x": 419,
+        "y": 155,
+        "w": 402,
+        "h": 80,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Do outro lado da tela.\nInstagram · @canedo_webstudio",
+        "href": "https://www.instagram.com/canedo_webstudio/",
+        "x": 419,
+        "y": 240,
+        "w": 402,
+        "h": 52,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Boas ideias começam com um oi.\ncanedodeveloper@gmail.com",
+        "href": "mailto:canedodeveloper@gmail.com",
+        "x": 419,
+        "y": 297,
+        "w": 402,
+        "h": 52,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/img/labellaprojeotbanner.webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/clarifyimg.webp",
+        "loaded": true
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Clash",
+        "status": "loaded"
+      },
+      {
+        "family": "Clash",
+        "status": "loaded"
+      }
+    ],
+    "gsap": "3.13.0",
+    "errors": []
+  },
+  {
+    "name": "linkbio-768x1024",
+    "viewport": [
+      768,
+      1024
+    ],
+    "scroll": [
+      768,
+      1024
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Seu próximo\nsalto digital.",
+        "href": null,
+        "x": 32,
+        "y": 460,
+        "w": 333,
+        "h": 107,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "controls": [
+      {
+        "tag": "A",
+        "text": "Canedo.\nWEB\nSTUDIO",
+        "href": "index.html",
+        "x": 32,
+        "y": 30,
+        "w": 204,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Pausar motion",
+        "href": null,
+        "x": 608,
+        "y": 30,
+        "w": 128,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "href": "https://wa.me/5524988100625?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+        "x": 416,
+        "y": 213,
+        "w": 320,
+        "h": 180,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "href": "index.html#projetos",
+        "x": 416,
+        "y": 405,
+        "w": 320,
+        "h": 219,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Do outro lado da tela.\nInstagram · @canedo_webstudio",
+        "href": "https://www.instagram.com/canedo_webstudio/",
+        "x": 416,
+        "y": 636,
+        "w": 320,
+        "h": 110,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Boas ideias começam com um oi.\ncanedodeveloper@gmail.com",
+        "href": "mailto:canedodeveloper@gmail.com",
+        "x": 416,
+        "y": 758,
+        "w": 320,
+        "h": 110,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/img/labellaprojeotbanner.webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/clarifyimg.webp",
+        "loaded": true
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Clash",
+        "status": "loaded"
+      },
+      {
+        "family": "Clash",
+        "status": "loaded"
+      }
+    ],
+    "gsap": "3.13.0",
+    "errors": []
+  },
+  {
+    "name": "linkbio-568x320",
+    "viewport": [
+      568,
+      320
+    ],
+    "scroll": [
+      568,
+      320
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Seu próximo\nsalto digital.",
+        "href": null,
+        "x": 15,
+        "y": 127,
+        "w": 227,
+        "h": 74,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "controls": [
+      {
+        "tag": "A",
+        "text": "Canedo.",
+        "href": "index.html",
+        "x": 15,
+        "y": 3,
+        "w": 80,
+        "h": 44,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Pausar motion",
+        "href": null,
+        "x": 440,
+        "y": 8,
+        "w": 113,
+        "h": 34,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "VAMOS CONVERSAR\nUma ideia sua.\nNosso próximo projeto.",
+        "href": "https://wa.me/5524988100625?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+        "x": 262,
+        "y": 69,
+        "w": 291,
+        "h": 57,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "href": "index.html#projetos",
+        "x": 262,
+        "y": 131,
+        "w": 291,
+        "h": 63,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Do outro lado da tela.\nInstagram · @canedo_webstudio",
+        "href": "https://www.instagram.com/canedo_webstudio/",
+        "x": 262,
+        "y": 199,
+        "w": 291,
+        "h": 41,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Boas ideias começam com um oi.\ncanedodeveloper@gmail.com",
+        "href": "mailto:canedodeveloper@gmail.com",
+        "x": 262,
+        "y": 246,
+        "w": 291,
+        "h": 41,
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/img/labellaprojeotbanner.webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/clarifyimg.webp",
+        "loaded": true
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Clash",
+        "status": "loaded"
+      },
+      {
+        "family": "Clash",
+        "status": "loaded"
+      }
+    ],
+    "gsap": "3.13.0",
+    "errors": []
+  },
+  {
+    "name": "reduced",
+    "controls": [
+      {
+        "text": "Canedo.\nWEB\nSTUDIO",
+        "visible": true
+      },
+      {
+        "text": "Motion pausado",
+        "visible": true
+      },
+      {
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "visible": true
+      },
+      {
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "visible": true
+      },
+      {
+        "text": "Do outro lado da tela.\nInstagram · @canedo_webstudio",
+        "visible": true
+      },
+      {
+        "text": "Boas ideias começam com um oi.\ncanedodeveloper@gmail.com",
+        "visible": true
+      }
+    ],
+    "animations": []
+  },
+  {
+    "name": "nojs",
+    "controls": [
+      {
+        "text": "Canedo.\nWEB\nSTUDIO",
+        "visible": true
+      },
+      {
+        "text": "Pausar motion",
+        "visible": false
+      },
+      {
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "visible": true
+      },
+      {
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "visible": true
+      },
+      {
+        "text": "Do outro lado da tela.\nInstagram · @canedo_webstudio",
+        "visible": true
+      },
+      {
+        "text": "Boas ideias começam com um oi.\ncanedodeveloper@gmail.com",
+        "visible": true
+      }
+    ],
+    "animations": []
+  },
+  {
+    "name": "blocked-gsap",
+    "controls": [
+      {
+        "text": "Canedo.\nWEB\nSTUDIO",
+        "visible": true
+      },
+      {
+        "text": "Pausar motion",
+        "visible": true
+      },
+      {
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "visible": true
+      },
+      {
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "visible": true
+      },
+      {
+        "text": "Do outro lado da tela.\nInstagram · @canedo_webstudio",
+        "visible": true
+      },
+      {
+        "text": "Boas ideias começam com um oi.\ncanedodeveloper@gmail.com",
+        "visible": true
+      }
+    ],
+    "animations": [
+      {
+        "state": "running",
+        "name": "ambient"
+      },
+      {
+        "state": "running",
+        "name": "spin"
+      },
+      {
+        "state": "running",
+        "name": "drift"
+      },
+      {
+        "state": "running",
+        "name": "orbit-turn"
+      },
+      {
+        "state": "running",
+        "name": "spin"
+      },
+      {
+        "state": "running",
+        "name": "spin"
+      }
+    ]
+  }
+]

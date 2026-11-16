@@ -84,7 +84,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
         scrollTrigger: {
           trigger: h2,
           start: "top 85%",
-          toggleActions: "play pause play reverse"
+          toggleActions: "play none play reverse"
         },
         opacity: 0,
         y: -50,
@@ -95,14 +95,159 @@ document.addEventListener("DOMContentLoaded", (event) => {
     });
   }
 
+  // Magnetismo + Preenchimento Líquido Direcional 100% GPU (Zero Layout Thrashing)
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const isCoarsePointer = window.matchMedia("(pointer: coarse)").matches;
+
+  gsap.utils.toArray(".btn, .mensagem-btn").forEach((btn) => {
+    let ink = btn.querySelector(".btn-ink");
+    if (!ink) {
+      ink = document.createElement("span");
+      ink.className = "btn-ink";
+      ink.setAttribute("aria-hidden", "true");
+      btn.prepend(ink);
+    }
+    const icon = btn.querySelector("img, svg");
+
+    let cachedRect = null;
+    let xTo = null;
+    let yTo = null;
+
+    function measureBaseRect() {
+      const r = btn.getBoundingClientRect();
+      const currX = Number(gsap.getProperty(btn, "x")) || 0;
+      const currY = Number(gsap.getProperty(btn, "y")) || 0;
+      cachedRect = {
+        left: r.left - currX,
+        top: r.top - currY,
+        width: r.width || 1,
+        height: r.height || 1,
+      };
+    }
+
+    btn.addEventListener("pointerenter", (e) => {
+      measureBaseRect();
+
+      if (!reduceMotion && !isCoarsePointer && !xTo) {
+        xTo = gsap.quickTo(btn, "x", { duration: 0.18, ease: "power3.out" });
+        yTo = gsap.quickTo(btn, "y", { duration: 0.18, ease: "power3.out" });
+      }
+
+      if (!reduceMotion && cachedRect) {
+        const localX = e.clientX - cachedRect.left;
+        const localY = e.clientY - cachedRect.top;
+        const maxDist = Math.hypot(
+          Math.max(localX, cachedRect.width - localX),
+          Math.max(localY, cachedRect.height - localY)
+        );
+        const coverScale = Math.max(1.2, maxDist / 74);
+
+        gsap.killTweensOf(ink);
+        gsap.fromTo(
+          ink,
+          { x: localX, y: localY, scale: 0 },
+          {
+            x: localX,
+            y: localY,
+            scale: coverScale,
+            duration: 0.34,
+            ease: "power3.out",
+            overwrite: true,
+            force3D: true,
+          }
+        );
+
+        if (icon) {
+          gsap.fromTo(
+            icon,
+            { x: -2.5, y: 2.5 },
+            { x: 0, y: 0, duration: 0.28, ease: "power3.out", overwrite: true, force3D: true }
+          );
+        }
+      }
+    });
+
+    btn.addEventListener(
+      "pointermove",
+      (e) => {
+        if (!xTo || !yTo || !cachedRect) return;
+        const nx = (e.clientX - cachedRect.left - cachedRect.width * 0.5) / (cachedRect.width * 0.5);
+        const ny = (e.clientY - cachedRect.top - cachedRect.height * 0.5) / (cachedRect.height * 0.5);
+        xTo(gsap.utils.clamp(-7, 7, nx * 7));
+        yTo(gsap.utils.clamp(-4.5, 4.5, ny * 4.5));
+      },
+      { passive: true }
+    );
+
+    btn.addEventListener("pointerleave", (e) => {
+      if (!reduceMotion && cachedRect) {
+        const localX = gsap.utils.clamp(0, cachedRect.width, e.clientX - cachedRect.left);
+        const localY = gsap.utils.clamp(0, cachedRect.height, e.clientY - cachedRect.top);
+        gsap.to(ink, {
+          x: localX,
+          y: localY,
+          scale: 0,
+          duration: 0.26,
+          ease: "power2.out",
+          overwrite: true,
+          force3D: true,
+        });
+      }
+      if (xTo && yTo) {
+        xTo(0);
+        yTo(0);
+      }
+      cachedRect = null;
+    });
+  });
+
+  if (!reduceMotion && !isCoarsePointer) {
+    gsap.utils.toArray("[data-magnetic]:not(.btn):not(.mensagem-btn)").forEach((el) => {
+      let cachedRect = null;
+      let xTo = null;
+      let yTo = null;
+
+      el.addEventListener("pointerenter", () => {
+        const r = el.getBoundingClientRect();
+        const currX = Number(gsap.getProperty(el, "x")) || 0;
+        const currY = Number(gsap.getProperty(el, "y")) || 0;
+        cachedRect = {
+          left: r.left - currX,
+          top: r.top - currY,
+          width: r.width || 1,
+          height: r.height || 1,
+        };
+        if (!xTo) {
+          xTo = gsap.quickTo(el, "x", { duration: 0.18, ease: "power3.out" });
+          yTo = gsap.quickTo(el, "y", { duration: 0.18, ease: "power3.out" });
+        }
+      });
+
+      el.addEventListener(
+        "pointermove",
+        (e) => {
+          if (!xTo || !yTo || !cachedRect) return;
+          const nx = (e.clientX - cachedRect.left - cachedRect.width * 0.5) / (cachedRect.width * 0.5);
+          const ny = (e.clientY - cachedRect.top - cachedRect.height * 0.5) / (cachedRect.height * 0.5);
+          xTo(gsap.utils.clamp(-6, 6, nx * 6));
+          yTo(gsap.utils.clamp(-4, 4, ny * 4));
+        },
+        { passive: true }
+      );
+
+      el.addEventListener("pointerleave", () => {
+        if (xTo && yTo) {
+          xTo(0);
+          yTo(0);
+        }
+        cachedRect = null;
+      });
+    });
+  }
+
   mm.add("(min-width: 769px)", () => {
 
     splitH2ScrollAnimation()
-
-    gsap.utils.toArray(".btn").forEach((btn) => {
-      btn.addEventListener("mouseenter", () => gsap.to(btn, { y: -3, duration: 0.2, overwrite: "auto" }));
-      btn.addEventListener("mouseleave", () => gsap.to(btn, { y: 0, duration: 0.2, overwrite: "auto" }));
-    });
 
     const tl = gsap.timeline();
 
@@ -159,8 +304,8 @@ document.addEventListener("DOMContentLoaded", (event) => {
       scrollTrigger: {
         trigger: ".servicos",
         start: "10% 85%",
-        end: "80% 70%",
-        toggleActions: "restart reverse restart reverse",
+        end: "60% 70%",
+        toggleActions: "play none play reverse",
         scrub: 1,
         markers: false,
       }
@@ -244,6 +389,17 @@ document.addEventListener("DOMContentLoaded", (event) => {
         duration: 1
       }
     );
+
+    listItems.forEach((item, i) => {
+      item.onclick = () => {
+        const st = tl2.scrollTrigger;
+        if (!st) return;
+        const targetTime = i === 0 ? 0 : 0.5 * i + 0.08;
+        const progress = gsap.utils.clamp(0, 1, targetTime / tl2.duration());
+        const y = st.start + progress * (st.end - st.start);
+        window.scrollTo({ top: y, behavior: "smooth" });
+      };
+    });
   });
 
   mm.add("(max-width: 768px)", () => {
@@ -380,6 +536,17 @@ document.addEventListener("DOMContentLoaded", (event) => {
         duration: 0.7
       }
     );
+
+    listItems.forEach((item, i) => {
+      item.onclick = () => {
+        const st = tl2.scrollTrigger;
+        if (!st) return;
+        const targetTime = i === 0 ? 0 : 0.5 * i + 0.08;
+        const progress = gsap.utils.clamp(0, 1, targetTime / tl2.duration());
+        const y = st.start + progress * (st.end - st.start);
+        window.scrollTo({ top: y, behavior: "smooth" });
+      };
+    });
   });
 });
 

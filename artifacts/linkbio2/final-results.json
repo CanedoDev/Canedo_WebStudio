@@ -1,0 +1,573 @@
+[
+  {
+    "name": "1440x900",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      1440,
+      900
+    ],
+    "controls": [
+      {
+        "text": "Canedo.\nWEB\nSTUDIO",
+        "href": "index.html",
+        "rect": [
+          60.46875,
+          52.515625,
+          203.515625,
+          44
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "Pausar motion",
+        "href": null,
+        "rect": [
+          1251.65625,
+          52.515625,
+          127.875,
+          44
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "href": "https://wa.me/5524988100625?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+        "rect": [
+          779.515625,
+          176.90625,
+          600.015625,
+          190.71875
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "href": "index.html#projetos",
+        "rect": [
+          779.515625,
+          379.625,
+          600.015625,
+          231.71875
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "Instagram\nBastidores & projetos",
+        "href": "https://www.instagram.com/canedo_webstudio/",
+        "rect": [
+          779.515625,
+          679.96875,
+          289,
+          65
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "E-mail\nEnvie a sua ideia",
+        "href": "mailto:canedodeveloper@gmail.com",
+        "rect": [
+          1090.515625,
+          679.96875,
+          289.015625,
+          65
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "copyOverlapsNav": false,
+    "gsap": "3.13.0",
+    "images": true,
+    "titleOpacity": "1",
+    "pause": {
+      "pressed": "true",
+      "animations": [
+        "running",
+        "running",
+        "running",
+        "running",
+        "running",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ]
+    },
+    "resume": "false",
+    "focus": {
+      "tag": "A",
+      "outline": "solid"
+    },
+    "errors": []
+  },
+  {
+    "name": "390x844",
+    "viewport": [
+      390,
+      844
+    ],
+    "scroll": [
+      390,
+      844
+    ],
+    "controls": [
+      {
+        "text": "Canedo.\nWEB\nSTUDIO",
+        "href": "index.html",
+        "rect": [
+          23,
+          17,
+          155.28125,
+          44
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "Pausar motion",
+        "href": null,
+        "rect": [
+          254.40625,
+          17,
+          112.59375,
+          44
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "href": "https://wa.me/5524988100625?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+        "rect": [
+          23,
+          318.109375,
+          344,
+          153.671875
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "href": "index.html#projetos",
+        "rect": [
+          23,
+          480.78125,
+          344,
+          173.984375
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "Instagram\nBastidores & projetos",
+        "href": "https://www.instagram.com/canedo_webstudio/",
+        "rect": [
+          23,
+          697.375,
+          166,
+          56
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "E-mail\nEnvie a sua ideia",
+        "href": "mailto:canedodeveloper@gmail.com",
+        "rect": [
+          201,
+          697.375,
+          166,
+          56
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "copyOverlapsNav": false,
+    "gsap": "3.13.0",
+    "images": true,
+    "titleOpacity": "1",
+    "errors": []
+  },
+  {
+    "name": "320x568",
+    "viewport": [
+      320,
+      568
+    ],
+    "scroll": [
+      320,
+      568
+    ],
+    "controls": [
+      {
+        "text": "Canedo.\nWEB\nSTUDIO",
+        "href": "index.html",
+        "rect": [
+          18,
+          10,
+          155.28125,
+          44
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "Pausar motion",
+        "href": null,
+        "rect": [
+          196.703125,
+          10,
+          105.296875,
+          44
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "href": "https://wa.me/5524988100625?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+        "rect": [
+          18,
+          248,
+          284,
+          89.375
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "href": "index.html#projetos",
+        "rect": [
+          18,
+          344.375,
+          284,
+          98.328125
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "Instagram\nBastidores & projetos",
+        "href": "https://www.instagram.com/canedo_webstudio/",
+        "rect": [
+          18,
+          458.34375,
+          137,
+          56
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "E-mail\nEnvie a sua ideia",
+        "href": "mailto:canedodeveloper@gmail.com",
+        "rect": [
+          165,
+          458.34375,
+          137,
+          56
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "copyOverlapsNav": false,
+    "gsap": "3.13.0",
+    "images": true,
+    "titleOpacity": "1",
+    "errors": []
+  },
+  {
+    "name": "844x390",
+    "viewport": [
+      844,
+      390
+    ],
+    "scroll": [
+      844,
+      390
+    ],
+    "controls": [
+      {
+        "text": "Canedo.\nWEB\nSTUDIO",
+        "href": "index.html",
+        "rect": [
+          23,
+          7,
+          146.984375,
+          44
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "Pausar motion",
+        "href": null,
+        "rect": [
+          707.703125,
+          12,
+          113.296875,
+          34
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "href": "https://wa.me/5524988100625?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+        "rect": [
+          418.703125,
+          78,
+          402.296875,
+          89.375
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "href": "index.html#projetos",
+        "rect": [
+          418.703125,
+          172.375,
+          402.296875,
+          98.328125
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "Instagram\nBastidores & projetos",
+        "href": "https://www.instagram.com/canedo_webstudio/",
+        "rect": [
+          418.703125,
+          292.34375,
+          195.140625,
+          40
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "E-mail\nEnvie a sua ideia",
+        "href": "mailto:canedodeveloper@gmail.com",
+        "rect": [
+          625.84375,
+          292.34375,
+          195.15625,
+          40
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "copyOverlapsNav": false,
+    "gsap": "3.13.0",
+    "images": true,
+    "titleOpacity": "1",
+    "errors": []
+  },
+  {
+    "name": "568x320",
+    "viewport": [
+      568,
+      320
+    ],
+    "scroll": [
+      568,
+      320
+    ],
+    "controls": [
+      {
+        "text": "Canedo.",
+        "href": "index.html",
+        "rect": [
+          15,
+          3,
+          79.640625,
+          44
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "Pausar motion",
+        "href": null,
+        "rect": [
+          439.703125,
+          8,
+          113.296875,
+          34
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "VAMOS CONVERSAR\nUma ideia sua.\nNosso próximo projeto.",
+        "href": "https://wa.me/5524988100625?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+        "rect": [
+          262.40625,
+          69,
+          290.59375,
+          71.21875
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "href": "index.html#projetos",
+        "rect": [
+          262.40625,
+          145.21875,
+          290.59375,
+          78.359375
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "Instagram\nBastidores & projetos",
+        "href": "https://www.instagram.com/canedo_webstudio/",
+        "rect": [
+          262.40625,
+          237.78125,
+          142.296875,
+          40
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      },
+      {
+        "text": "E-mail\nEnvie a sua ideia",
+        "href": "mailto:canedodeveloper@gmail.com",
+        "rect": [
+          410.703125,
+          237.78125,
+          142.296875,
+          40
+        ],
+        "opacity": "1",
+        "visible": true,
+        "inside": true
+      }
+    ],
+    "copyOverlapsNav": false,
+    "gsap": "3.13.0",
+    "images": true,
+    "titleOpacity": "1",
+    "errors": []
+  },
+  {
+    "name": "reduced",
+    "links": [
+      {
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "visible": true
+      },
+      {
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "visible": true
+      },
+      {
+        "text": "Instagram\nBastidores & projetos",
+        "visible": true
+      },
+      {
+        "text": "E-mail\nEnvie a sua ideia",
+        "visible": true
+      }
+    ],
+    "animations": []
+  },
+  {
+    "name": "nojs",
+    "links": [
+      {
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "visible": true
+      },
+      {
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "visible": true
+      },
+      {
+        "text": "Instagram\nBastidores & projetos",
+        "visible": true
+      },
+      {
+        "text": "E-mail\nEnvie a sua ideia",
+        "visible": true
+      }
+    ],
+    "animations": []
+  },
+  {
+    "name": "blocked-gsap",
+    "links": [
+      {
+        "text": "VAMOS CONVERSAR\nWHATSAPP\nUma ideia sua.\nNosso próximo projeto.",
+        "visible": true
+      },
+      {
+        "text": "DESIGN QUE SAIU DO PAPEL\nExplore\nos projetos.\nConheça o portfólio",
+        "visible": true
+      },
+      {
+        "text": "Instagram\nBastidores & projetos",
+        "visible": true
+      },
+      {
+        "text": "E-mail\nEnvie a sua ideia",
+        "visible": true
+      }
+    ],
+    "animations": [
+      "running",
+      "running",
+      "running",
+      "running"
+    ]
+  }
+]

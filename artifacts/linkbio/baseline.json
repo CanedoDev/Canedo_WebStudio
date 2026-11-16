@@ -1,0 +1,485 @@
+[
+  {
+    "name": "portfolio-1440x900",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      6400,
+      6959
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Experiências digitais que convertem, escalam e posicionam",
+        "href": null,
+        "x": -4960,
+        "y": -335,
+        "w": 11360,
+        "h": 1408,
+        "visible": true,
+        "inside": false
+      },
+      {
+        "tag": "H2",
+        "text": "Últimos Projetos",
+        "href": null,
+        "x": 10,
+        "y": 2042,
+        "w": 794,
+        "h": 111,
+        "visible": true,
+        "inside": false
+      },
+      {
+        "tag": "H2",
+        "text": "Método Flow",
+        "href": null,
+        "x": 10,
+        "y": 3244,
+        "w": 1420,
+        "h": 111,
+        "visible": true,
+        "inside": false
+      },
+      {
+        "tag": "H2",
+        "text": "Pronto para transformar a sua empresa?",
+        "href": null,
+        "x": 437,
+        "y": 3629,
+        "w": 567,
+        "h": 0,
+        "visible": false,
+        "inside": false
+      }
+    ],
+    "controls": [
+      {
+        "tag": "A",
+        "text": "Canedo",
+        "href": "#home",
+        "x": 15,
+        "y": 41,
+        "w": 110,
+        "h": 35,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Solicitar orçamento",
+        "href": "https://wa.link/8yxkuj",
+        "x": 484,
+        "y": 597,
+        "w": 274,
+        "h": 62,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "saiba mais",
+        "href": "#sobre",
+        "x": 783,
+        "y": 598,
+        "w": 173,
+        "h": 60,
+        "visible": true,
+        "inside": true
+      },
+      {
+        "tag": "A",
+        "text": "Canedo",
+        "href": "#home",
+        "x": 2588,
+        "y": 385,
+        "w": 224,
+        "h": 68,
+        "visible": true,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "Fale comigo",
+        "href": "https://wa.link/8yxkuj",
+        "x": 2605,
+        "y": 526,
+        "w": 190,
+        "h": 60,
+        "visible": true,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "Links úteis",
+        "href": "linkbio.html",
+        "x": 2608,
+        "y": 621,
+        "w": 184,
+        "h": 60,
+        "visible": true,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "https://canedodev.github.io/Clarify/",
+        "x": 80,
+        "y": 2600,
+        "w": 141,
+        "h": 193,
+        "visible": true,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "https://portifolio-matheus-fotografo.vercel.app/",
+        "x": 365,
+        "y": 2600,
+        "w": 141,
+        "h": 193,
+        "visible": true,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "https://pizzarialabellapetropolis.com.br/",
+        "x": 650,
+        "y": 2600,
+        "w": 141,
+        "h": 193,
+        "visible": true,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "paginas/prime.html",
+        "x": 934,
+        "y": 2600,
+        "w": 141,
+        "h": 193,
+        "visible": true,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "/paginas/tempus.html",
+        "x": 1219,
+        "y": 2600,
+        "w": 141,
+        "h": 193,
+        "visible": true,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "paginas/ecommerce.html",
+        "x": 80,
+        "y": 2989,
+        "w": 141,
+        "h": 193,
+        "visible": true,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "https://canedodev.github.io/Hamburgersite/",
+        "x": 365,
+        "y": 2989,
+        "w": 141,
+        "h": 193,
+        "visible": true,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "paginas/hidromel.html",
+        "x": 650,
+        "y": 2989,
+        "w": 141,
+        "h": 193,
+        "visible": true,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "paginas/engelux.html",
+        "x": 934,
+        "y": 2989,
+        "w": 141,
+        "h": 193,
+        "visible": true,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "/paginas/kaze.html",
+        "x": 1219,
+        "y": 2989,
+        "w": 141,
+        "h": 193,
+        "visible": true,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "Fale diretamente comigo",
+        "href": "#servicos",
+        "x": 860,
+        "y": 4021,
+        "w": 163,
+        "h": 31,
+        "visible": true,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "#servicos",
+        "x": 860,
+        "y": 4014,
+        "w": 163,
+        "h": 31,
+        "visible": false,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "#servicos",
+        "x": 860,
+        "y": 4003,
+        "w": 163,
+        "h": 31,
+        "visible": false,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "#servicos",
+        "x": 860,
+        "y": 4004,
+        "w": 163,
+        "h": 31,
+        "visible": false,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "Solicitar análise",
+        "href": "https://wa.link/8yxkuj",
+        "x": 562,
+        "y": 3629,
+        "w": 120,
+        "h": 0,
+        "visible": false,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "Tirar dúvidas via whatsapp",
+        "href": "https://wa.me/5524988100625?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+        "x": 702,
+        "y": 3629,
+        "w": 176,
+        "h": 0,
+        "visible": false,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "https://www.instagram.com/canedo_webstudio/",
+        "x": 678,
+        "y": 3629,
+        "w": 28,
+        "h": 0,
+        "visible": false,
+        "inside": false
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "mailto:canedodeveloper@gmail.com",
+        "x": 734,
+        "y": 3629,
+        "w": 28,
+        "h": 0,
+        "visible": false,
+        "inside": false
+      }
+    ],
+    "images": [
+      {
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApklEQVR4nO3YsQ1CMQyEYcMCIGjZX0xAgxiA4gEFHSv4LskEQZHYgOLF1n1SBvgLJ1bMRERERERmRPJM8kJyZ5EBWEh2kvfQMe5+AvAZMSOq1nqwqDxxzEMxs8a01o4WVeaYp2LSxvTeNwBev1d4tQNgKaXs/wnZjsELH7IWzzAnnuEadkVMIsW+5RnWeVfEJFJEDCTfKT4fANxIXkNHiIiIiIiF8wVo5ml5T/IvBAAAAABJRU5ErkJggg==",
+        "loaded": true
+      },
+      {
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApklEQVR4nO3YsQ1CMQyEYcMCIGjZX0xAgxiA4gEFHSv4LskEQZHYgOLF1n1SBvgLJ1bMRERERERmRPJM8kJyZ5EBWEh2kvfQMe5+AvAZMSOq1nqwqDxxzEMxs8a01o4WVeaYp2LSxvTeNwBev1d4tQNgKaXs/wnZjsELH7IWzzAnnuEadkVMIsW+5RnWeVfEJFJEDCTfKT4fANxIXkNHiIiIiIiF8wVo5ml5T/IvBAAAAABJRU5ErkJggg==",
+        "loaded": true
+      },
+      {
+        "src": "assets/icons/logo fase 1 forma 3 svg.svg",
+        "loaded": true
+      },
+      {
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAnklEQVR4nO3Yuw1CMRBEUUPuGbyk9C8qIEEU8AI+ARnFgCzogODZq3skF3CDtVcuBQAAABiR7aPtU2vNZWaSrrbftpepYyLiYPvVY3qUpCizisQxN2JGjam17susMsfcickcs5H0+L3Cqx19N4HdPyHbPngZQlYRGeYkMlzDQcQgUuxbkWGdDyIGkSKik/RM8fkg6WL7PHUEAAAAynQ+xg6dJvHD4YMAAAAASUVORK5CYII=",
+        "loaded": true
+      },
+      {
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAnklEQVR4nO3Yuw1CMRBEUUPuGbyk9C8qIEEU8AI+ARnFgCzogODZq3skF3CDtVcuBQAAABiR7aPtU2vNZWaSrrbftpepYyLiYPvVY3qUpCizisQxN2JGjam17susMsfcickcs5H0+L3Cqx19N4HdPyHbPngZQlYRGeYkMlzDQcQgUuxbkWGdDyIGkSKik/RM8fkg6WL7PHUEAAAAynQ+xg6dJvHD4YMAAAAASUVORK5CYII=",
+        "loaded": true
+      },
+      {
+        "src": "assets/icons/arrow-bottom-right-svgrepo-com.svg",
+        "loaded": true
+      },
+      {
+        "src": "assets/icons/arrow-bottom-right-svgrepo-com.svg",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/clarifyimg.webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/iPhone 16 - 1.webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/labellaprojeotbanner.webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/Frame 1 (4).webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/Frame 1 (5).webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/Frame 1 (6).webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/Frame 1 (8).webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/Frame 1 (7).webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/Frame 1 (9).webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/img/Frame 1 (2).webp",
+        "loaded": true
+      },
+      {
+        "src": "assets/icons/arrow-bottom-right-svgrepo-com.svg",
+        "loaded": true
+      },
+      {
+        "src": "assets/icons/brush-svgrepo-com.svg",
+        "loaded": true
+      },
+      {
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApklEQVR4nO3YsQ1CMQyEYcMCIGjZX0xAgxiA4gEFHSv4LskEQZHYgOLF1n1SBvgLJ1bMRERERERmRPJM8kJyZ5EBWEh2kvfQMe5+AvAZMSOq1nqwqDxxzEMxs8a01o4WVeaYp2LSxvTeNwBev1d4tQNgKaXs/wnZjsELH7IWzzAnnuEadkVMIsW+5RnWeVfEJFJEDCTfKT4fANxIXkNHiIiIiIiF8wVo5ml5T/IvBAAAAABJRU5ErkJggg==",
+        "loaded": true
+      },
+      {
+        "src": "assets/icons/magnifying-glass-svgrepo-com (1).svg",
+        "loaded": true
+      },
+      {
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApklEQVR4nO3YsQ1CMQyEYcMCIGjZX0xAgxiA4gEFHSv4LskEQZHYgOLF1n1SBvgLJ1bMRERERERmRPJM8kJyZ5EBWEh2kvfQMe5+AvAZMSOq1nqwqDxxzEMxs8a01o4WVeaYp2LSxvTeNwBev1d4tQNgKaXs/wnZjsELH7IWzzAnnuEadkVMIsW+5RnWeVfEJFJEDCTfKT4fANxIXkNHiIiIiIiF8wVo5ml5T/IvBAAAAABJRU5ErkJggg==",
+        "loaded": true
+      },
+      {
+        "src": "assets/icons/rocket-svgrepo-com.svg",
+        "loaded": true
+      },
+      {
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApklEQVR4nO3YsQ1CMQyEYcMCIGjZX0xAgxiA4gEFHSv4LskEQZHYgOLF1n1SBvgLJ1bMRERERERmRPJM8kJyZ5EBWEh2kvfQMe5+AvAZMSOq1nqwqDxxzEMxs8a01o4WVeaYp2LSxvTeNwBev1d4tQNgKaXs/wnZjsELH7IWzzAnnuEadkVMIsW+5RnWeVfEJFJEDCTfKT4fANxIXkNHiIiIiIiF8wVo5ml5T/IvBAAAAABJRU5ErkJggg==",
+        "loaded": true
+      },
+      {
+        "src": "assets/icons/growth-grow-gardening-plant-svgrepo-com.svg",
+        "loaded": true
+      },
+      {
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApklEQVR4nO3YsQ1CMQyEYcMCIGjZX0xAgxiA4gEFHSv4LskEQZHYgOLF1n1SBvgLJ1bMRERERERmRPJM8kJyZ5EBWEh2kvfQMe5+AvAZMSOq1nqwqDxxzEMxs8a01o4WVeaYp2LSxvTeNwBev1d4tQNgKaXs/wnZjsELH7IWzzAnnuEadkVMIsW+5RnWeVfEJFJEDCTfKT4fANxIXkNHiIiIiIiF8wVo5ml5T/IvBAAAAABJRU5ErkJggg==",
+        "loaded": true
+      },
+      {
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApklEQVR4nO3YsQ1CMQyEYcMCIGjZX0xAgxiA4gEFHSv4LskEQZHYgOLF1n1SBvgLJ1bMRERERERmRPJM8kJyZ5EBWEh2kvfQMe5+AvAZMSOq1nqwqDxxzEMxs8a01o4WVeaYp2LSxvTeNwBev1d4tQNgKaXs/wnZjsELH7IWzzAnnuEadkVMIsW+5RnWeVfEJFJEDCTfKT4fANxIXkNHiIiIiIiF8wVo5ml5T/IvBAAAAABJRU5ErkJggg==",
+        "loaded": true
+      },
+      {
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAC0UlEQVR4nO1WW4hNYRTeLpNyLyIluRRGyJMHiVxKvLrGyIMmDx6Qy0h5kvAg84pkHjUiMiTNAylyeUVMPKjTuez1ff85Z5CZmF8ra0+705mz957xouar3Tnt/a+1vrX+dQuCUYwiA0ql0hwAh0h2kfxAskryO4Aekk+cc0edcwuCf41KpTKD5EUAP0n6Rg+A3yQ7y+Xywn9i3Dm3EYBEygE8EJGDAJZXq9WZJKeJSDPJfWoYQL+R+SYi20dknOT+SCGAbpIrkmTK5fIiAHdMZgDAieEaXw+gz7y55L0fm0UewEmL2EDmSDjnpgMomvHLWcnHSUTXQXJeakGSF0zwufd+nL7TX1N4Jks0ANy16+hIJRCG4RQrLQ3d6hips7FM35aWgOVEP4Bfzrn5aRjviryPvyeZj5VbV1oCJttpckfSEOgwLwez13s/pqYH/PDej89AoMXkHqch8EwPO+c21Sh5GREQkWNBBlifUKd60hD4ZEaaa97vjuXAlqxVFVVDGgKf9XAYhkvqfLtnir6KyNyMrVzlKomHSb6yK9hQ+01EptoQUmXv4iT1P8nTaqyOzpUm8z4NgesW5rYGZfXFFGq5tpVKpcXR1ZHstc45mKQAWk3n/UQCAPaYotcJY/lto4mo/STm1EN735pIIJ/PTyJZNmXrhjrnvW9S76NJWfPcjs4551bZTOgrFAqzEwkoAJyLJmCQAO/9BBHZQfIqyVskD0Tht/b91HS1B2kB4FSm/j0EdJCZnlB3hywEui2Ue4djWD3XDcqM99erqCGRy+UmatvVe+vt7Z0VhuFSkocB3GyUEzHya6KuaftESyb2ALbGhHN1MvyN1ruuakpORJaJyGZNSJIvYmcLJNdmMq4AcKXGYGi7XjsAl7SUWm84r00rGA74txM+AnBcSyi+fGiJAthJ8pp6a237ow2wG1oNxWJxcjASeO+bRqRgFP8b/gCoygrz5u75cAAAAABJRU5ErkJggg==",
+        "loaded": true
+      },
+      {
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAADEUlEQVR4nO2Zu2sUURTGZ2OIWhhRmzRGEdKlMBJEEBshAS1MIxZB7KxVMIUvsNI6qVQQgiLiE0xrKqP4QP0HFBEFFUF84CPr6ydnPdecvTuzMzuZmawwH4TsnMc937dz59wzSRCUKFGixH8NYD1wFDgFHJbrNuC0QTmdBo4BA82CFwOThOMSsLJQ9kGN0yrgSgQn4bokLOmcBswCZ4AD+vur2l8AmwsUsUVrCr7oDtmvd0U4Cs77ScPq+Ci30fOtAe6o/wdwEOjIUUAHcERrCW4DvV7MAPBJ/UPWcV2NYxGLdwInzW2dBnpyENGjazuckNoRsWMac9Ua36ixTnlIsoXkDGcoQnaF41FDTLzsFMFra/ylxqZbxrsjaF7kt5ZQQKeu4TjcTCikw3FoIJigqEMF2Ad81+sHwLoUIlYDM+b5O24IJuaTWoi53gg8U/MHYFcLIkaAd5r7UrpUME8+9pvubylxrtdPqes3MCFnUsx5NaGxghuyRlwdH8K1mRA5M/Y2ZHlxIfaK9viqhjwC+kLi+tSHxkpOJWkdB+FozrdQIQ7XgBX/Arw43+6NEk80TPr8buPbCbxX33NgU4ovbBlwwScbJmTUHDRPgcFWhGhMN3DRrHlWfxzE1x2zRg2ebVA5oRxHG+KsAVgL3PU7SVIhZs09wGeXA3yTTpcwtwb97Dpkw7aN7Vr6QI6bB3JKH+r6xHhC/Vr4YVwjCRNCYyMZt40kVkiTFtmSkLRgDq6mcBiJiosVor5eHdws8h4aLRqGxlRCvDGibYbGVEL8OMVbYFuQEYCtwCtbICmfaMPCDo3TRQrJY2j8qa1+UWFCMhoad+Q2NAatJv61LQcum7sl7/5Lm6wRekbF1cldiNrdVnN/FHgcMTTK1HAvbGpoCyFFDY2FCclzaCxcSNZD44ILyWJoDNpFSFpQClFkVWC+IC2fUkgbCqmqrSuLAvMFCeroqCOYtUaZXgWHmolpFyFAl/43TXDfOobMEBeLooQkRP3LHbBd1JltFoVbBQiZieFQ1eEzszfUEiVKlCgRpMEfdWdfOaJAFWAAAAAASUVORK5CYII=",
+        "loaded": true
+      }
+    ],
+    "fonts": [
+      {
+        "family": "clash",
+        "status": "loaded"
+      },
+      {
+        "family": "clashL",
+        "status": "loaded"
+      },
+      {
+        "family": "clashR",
+        "status": "loaded"
+      },
+      {
+        "family": "Zalando Sans Expanded",
+        "status": "unloaded"
+      },
+      {
+        "family": "Zalando Sans Expanded",
+        "status": "unloaded"
+      },
+      {
+        "family": "Zalando Sans Expanded",
+        "status": "unloaded"
+      },
+      {
+        "family": "Zalando Sans Expanded",
+        "status": "unloaded"
+      },
+      {
+        "family": "Zalando Sans Expanded",
+        "status": "unloaded"
+      },
+      {
+        "family": "Zalando Sans Expanded",
+        "status": "loaded"
+      }
+    ],
+    "gsap": "3.13.0",
+    "errors": [
+      "404 http://127.0.0.1:8766/fonts/ClashDisplay-Medium.woff2"
+    ]
+  }
+]

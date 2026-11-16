@@ -170,11 +170,47 @@ div.header {
 }
 
 .logo a {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
     color: white;
     font-size: 30px;
     font-family: 'clashR', sans-serif;
     font-weight: normal;
-    transition: 0.3s ease;
+    will-change: transform;
+    transition: color 0.25s ease, opacity 0.25s ease;
+}
+
+.logo-avatar {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    padding: 1.5px;
+    background: linear-gradient(135deg, #F7499F, #98195C);
+    box-shadow: 0 0 16px rgba(247, 73, 159, 0.38);
+    flex-shrink: 0;
+}
+
+.logo-avatar img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 20%;
+    display: block;
+}
+
+.logo-dot {
+    position: absolute;
+    right: 0px;
+    bottom: 0px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #F7499F;
+    border: 2px solid #07090E;
+    box-shadow: 0 0 10px #F7499F;
 }
 
 .header-dir .hamburguer {
@@ -276,34 +312,71 @@ h1 {
     margin: 100px 0;
 }
 
-/* Buttons (hero) */
+/* Buttons (hero & global magnetic + fluid ink fill — GPU compositor only) */
 a.btn {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
     height: auto;
     width: auto;
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
     text-align: center;
     text-decoration: none;
     font-family: 'Zalando Sans Expanded', sans-serif;
     color: #eeeeee;
-    border-radius: 30px;
-    background-color: rgba(154, 154, 154, 0.212);
-    padding: 15px 20px;
+    border-radius: 999px;
+    background-color: rgba(34, 22, 30, 0.72);
+    border: 1px solid rgba(234, 204, 218, 0.22);
+    padding: 15px 22px;
     font-size: 18px;
     white-space: nowrap;
     vertical-align: middle;
-    text-align: center;
     margin: 10px;
+    will-change: transform;
+    backface-visibility: hidden;
+    transform: translateZ(0);
+    transition: border-color 0.22s ease, box-shadow 0.22s ease, color 0.22s ease;
+}
+
+/* Tinta Líquida Direcional 100% GPU (translate3d + scale baixo, zero left/top) */
+.btn-ink {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 160px;
+    height: 160px;
+    margin-left: -80px;
+    margin-top: -80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #F7499F 0%, #BE2775 52%, #98195C 100%);
+    transform: translate3d(0, 0, 0) scale(0);
+    will-change: transform;
+    backface-visibility: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+a.btn > span:not(.btn-ink),
+a.btn > img,
+a.btn > svg {
+    position: relative;
+    z-index: 1;
 }
 
 a.btn:hover {
-    background-color: rgba(154, 154, 154, 0.312);
-    transition: 0.2s;
+    border-color: rgba(247, 73, 159, 0.85);
+    box-shadow: 0 10px 26px rgba(247, 73, 159, 0.3);
+    color: #ffffff;
 }
 
-a.btn span {
+a.btn span:not(.btn-ink) {
     display: inline-block;
     vertical-align: middle;
-    margin-right: 8px;
+    margin-right: 0;
+    transition: color 0.2s ease;
 }
 
 a.btn img {
@@ -311,6 +384,8 @@ a.btn img {
     vertical-align: middle;
     width: 30px;
     height: 30px;
+    will-change: transform;
+    transition: filter 0.2s ease;
 }
 
 a.btn-port img {
@@ -319,18 +394,16 @@ a.btn-port img {
 
 .hero-content a.btn-port {
     border: 1px solid #AD0485;
-    background: rgba(26, 26, 26, 0.34);
-    backdrop-filter: blur(23.5px);
+    background: rgba(24, 8, 18, 0.78);
 }
 
 a.btn-contato img {
-    margin-left: 5%;
+    margin-left: 2px;
     rotate: 90deg;
-
 }
 
 .hero a.btn-port:hover {
-    background: rgba(0, 0, 0, 0.255);
+    border-color: #F7499F;
 }
 
 button.button img {
@@ -400,17 +473,26 @@ button.button img {
 .nav-menu ul li a {
     background-color: #f9e6f2e2;
     color: #0f0f0f;
-    transition: 0.2s;
+    border-color: rgba(190, 39, 117, 0.28);
+    transition: color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
     border-radius: 50px;
 }
 
 .nav-menu ul li a:hover {
-    background-color: #fbf1f7e2;
+    color: #ffffff;
+    border-color: #F7499F;
+}
+
+.nav-menu ul li a:hover span:not(.btn-ink) {
+    color: #ffffff;
 }
 
 .nav-menu ul li a img {
     color: #0f0f0f;
+}
 
+.nav-menu ul li a:hover img {
+    filter: brightness(0) invert(1);
 }
 
 .especialista-nav img{
@@ -418,7 +500,7 @@ button.button img {
 }
 
 .menu-btn-second img {
-    transform: rotate(-45deg);
+    rotate: -45deg;
 }
 
 /* MAIN */
@@ -552,8 +634,13 @@ section.projetos {
 }
 
 div.servicos-titulo {
-    margin: 4.5vmax 0;
+    margin: clamp(76px, 9.5vh, 100px) 0 clamp(24px, 3.5vh, 48px);
     padding: 0;
+}
+
+div.servicos-titulo h2.h2-servicos {
+    font-size: clamp(48px, 5vw, 84px);
+    line-height: 1.05;
 }
 
 div.pin-section {
@@ -568,14 +655,14 @@ div.pin-section {
 }
 
 .content {
-    gap: 200px;
+    gap: clamp(80px, 10vw, 200px);
     width: 90%;
     margin: 0;
     padding: 0;
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-bottom: 100px;
+    margin-bottom: clamp(24px, 5vh, 80px);
     position: relative;
 }
 
@@ -584,14 +671,25 @@ div.pin-section {
     font-weight: normal;
     display: flex;
     flex-direction: column;
-    gap: 30px;
-    font-size: 60px;
+    gap: clamp(16px, 2.6vh, 30px);
+    font-size: clamp(44px, 3.8vw, 60px);
     color: #eee;
     margin: 0;
     padding: 0;
     padding-left: 20px;
     list-style: none;
     flex-grow: 0;
+    position: relative;
+    z-index: 5;
+}
+
+.content ul li.list-child {
+    cursor: pointer;
+    user-select: none;
+}
+
+.content ul li.list-child:hover {
+    color: #F7499F !important;
 }
 
 
@@ -615,7 +713,7 @@ div.pin-section {
 }
 
 .right .slide {
-    gap: 100px;
+    gap: clamp(48px, 6vw, 100px);
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -631,12 +729,12 @@ div.pin-section {
 
 .right .slide>img {
     object-fit: cover;
-    width: 30%;
+    width: clamp(180px, 24%, 30%);
 }
 
 .right .slide .txt-slide {
-    align-self: flex-start;
-    margin-top: 30px;
+    align-self: center;
+    margin-top: 0;
     display: flex;
     flex-direction: column;
     align-items: start;
@@ -652,18 +750,20 @@ div.pin-section {
 .right .slide h3 {
     font-family: 'clashR', sans-serif;
     font-weight: normal;
-    font-size: 60px;
+    font-size: clamp(38px, 3.6vw, 60px);
+    line-height: 1.08;
     color: #eee;
 }
 
 .right .slide p {
-    margin: 30px 0;
+    margin: clamp(16px, 2.2vh, 30px) 0;
     color: #c5c5c5;
-    font-size: 24px;
+    font-size: clamp(17px, 1.45vw, 24px);
+    line-height: 1.42;
 }
 
 .right .slide h3.ponto-especial {
-    font-size: 58px;
+    font-size: clamp(38px, 3.5vw, 58px);
 }
 
 .right .slide h3.ponto-especial span {
@@ -674,13 +774,12 @@ div.pin-section {
 
 .right .slide .txt-slide a {
     border: 1px solid #AD0485;
-    background: rgba(26, 26, 26, 0.34);
-    backdrop-filter: blur(23.5px);
-    transition: 0.3s;
+    background: rgba(24, 8, 18, 0.78);
+    transition: border-color 0.22s ease, box-shadow 0.22s ease;
 }
 
 .right .slide .txt-slide a img {
-    transform: rotate(-45deg);
+    rotate: -45deg;
 }
 
 
@@ -757,7 +856,7 @@ section.contato {
 }
 
 .contato-botoes ul li a {
-    transition: 0.2s;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
 
 .redes-link {
@@ -780,50 +879,52 @@ section.contato {
 }
 
 .redes-link ul li a {
-    padding: 10px;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 12px;
     display: flex;
     border-radius: 50%;
     background-color: rgba(154, 154, 154, 0.212);
+    border: 1px solid rgba(234, 204, 218, 0.22);
     justify-content: center;
     align-items: center;
-    transition: 0.2s;
+    will-change: transform;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .redes-link ul li a svg,
 .redes-link ul li a img {
+    position: relative;
+    z-index: 1;
     width: 30px;
     height: 30px;
 }
 
 .redes-link ul li a:hover {
-    transform: translateY(-3px);
+    border-color: #F7499F;
+    box-shadow: 0 8px 24px rgba(247, 73, 159, 0.35);
 }
 
 
 a.contato-btn {
-
-    background-color: rgba(154, 154, 154, 0.212);
-    backdrop-filter: blur(10px);
-
-
+    background-color: rgba(34, 22, 30, 0.75);
     width: auto;
-    padding: 20px 20px;
+    padding: 20px 24px;
     display: flex;
     justify-content: center;
     align-items: center;
-    border-radius: 50px;
+    border-radius: 999px;
 }
 
 
 .contato-botoes ul li a.contato-first {
     border: 1px solid #AD0485;
-    background: rgba(26, 26, 26, 0.34);
-    backdrop-filter: blur(23.5px);
-
+    background: rgba(24, 8, 18, 0.82);
 }
 
 .contato-botoes ul li a.contato-first img {
-    transform: rotate(-135deg);
+    rotate: -135deg;
 }
 
 .contato-botoes .zap img {
@@ -831,7 +932,7 @@ a.contato-btn {
 }
 
 .contato a.contato-first:hover {
-    background: rgba(0, 0, 0, 0.255);
+    border-color: #F7499F;
 }
 
 
@@ -881,7 +982,13 @@ a.contato-btn {
 
     .logo a {
         color: white;
-        font-size: 20px;
+        font-size: 18px;
+        gap: 8px;
+    }
+
+    .logo-avatar {
+        width: 32px;
+        height: 32px;
     }
 
     .header-dir .hamburguer span {
