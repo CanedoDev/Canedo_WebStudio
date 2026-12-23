@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07090E">
+    <meta name="description" content="ERP MCLog: sistema completo de gestão logística, reunindo clientes, propostas, viagens, frota, custódia e financeiro.">
+    <title>ERP MCLog | Canedo Web Studio</title>
+    <link rel="shortcut icon" href="../assets/icons/logo%20fase%201%20forma%203%20svg.svg" type="image/x-icon">
+    <link rel="preload" href="../assets/fonts/clash-display-font-1768824553-0/ClashDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="cases.css">
+    <link rel="preload" as="style" href="https://unpkg.com/kursor/dist/kursor.css" onload="this.rel='stylesheet'">
+    <script src="https://unpkg.com/kursor/dist/kursor.js" defer></script>
+</head>
+<body class="case-page">
+    <main class="case-shell">
+        <nav class="case-topbar" aria-label="Navegação do portfólio">
+            <a class="btn case-back-btn" href="../index.html#projetos">
+                <svg class="case-btn-arrow case-btn-arrow--back" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Voltar aos projetos</span>
+            </a>
+            <a class="btn case-nav-secondary" href="../projetos.html">
+                <span>Todos os projetos</span>
+                <svg class="case-btn-arrow case-btn-arrow--out" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+        </nav>
+
+        <header class="case-intro">
+            <p class="case-category">Sistema ERP Logístico</p>
+            <h1>ERP MCLog</h1>
+            <p class="case-summary">Plataforma completa de gestão para transporte e consultoria logística, integrando clientes, propostas, viagens, frota, custódia e financeiro em um único painel.</p>
+        </header>
+
+        <section class="case-video" aria-labelledby="case-video-title">
+            <h2 id="case-video-title">Veja o projeto em vídeo</h2>
+            <video controls playsinline preload="none" aria-labelledby="case-video-title">
+                <source src="../assets/videos/mclog-erp.mp4" type="video/mp4">
+                <a href="../assets/videos/mclog-erp.mp4">Abrir o vídeo do ERP MCLog</a>
+            </video>
+            <div class="case-walkthrough">
+                <h3>Percurso do vídeo</h3>
+                <ol>
+                    <li>Abertura no painel executivo de indicadores com navegação para a gestão de viagens e ordens.</li>
+                    <li>Consulta e filtragem rápida na base de clientes e operações vinculadas.</li>
+                    <li>Aplicação de filtros na visão financeira para controle de receitas, custos e repasses (com dados demonstrativos).</li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="case-details" aria-labelledby="case-details-title">
+            <h2 id="case-details-title">Como foi feito</h2>
+            <p class="case-summary">A MCLog precisava unificar controles dispersos de operação, rotas, serviços e financeiro. O ERP centralizou cada etapa do despacho ao fechamento contábil, gerando economia estimada de mais de 10% no primeiro período de uso pela organização operacional, de rotas, serviços e financeiro.</p>
+            <dl>
+                <div><dt>Tecnologias</dt><dd>JavaScript, React, Vite, Node.js, Express, Prisma e PostgreSQL.</dd></div>
+                <div><dt>Arquitetura</dt><dd>Backend em Node.js e Express em arquitetura MVC com camada de Services e Prisma ORM sobre PostgreSQL, com isolamento de dados por organização. Frontend SPA em React + Vite.</dd></div>
+                <div><dt>Resultado</dt><dd>Economia estimada de mais de 10% no primeiro período de uso com gestão integrada de operação, rotas, serviços e financeiro.</dd></div>
+            </dl>
+            <div class="case-actions">
+                <a class="btn btn-port" href="https://github.com/CanedoDev/mclog-erp" target="_blank" rel="noopener">
+                    <span>Ver repositório no GitHub</span>
+                    <svg class="case-btn-arrow case-btn-arrow--out" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a class="btn case-nav-secondary" href="https://wa.link/8yxkuj" target="_blank" rel="noopener">
+                    <span>Quero um sistema sob medida</span>
+                    <svg class="case-btn-arrow case-btn-arrow--out" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+        </section>
+    </main>
+    <script defer src="../transicao.js"></script>
+</body>
+</html>

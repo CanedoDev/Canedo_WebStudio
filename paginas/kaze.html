@@ -1,67 +1,58 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Landing page Kaze | Portfólio Canedo</title>
-    <meta name="description" content="Conheça a apresentação visual do projeto de landing page Kaze, parte do portfólio de design e desenvolvimento web da Canedo.">
-    <link rel="canonical" href="https://canedoweb.vercel.app/paginas/kaze.html">
-    <meta property="og:locale" content="pt_BR">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Canedo Web Studio">
-    <meta property="og:title" content="Landing page Kaze | Portfólio Canedo">
-    <meta property="og:description" content="Conheça a apresentação visual do projeto de landing page Kaze, parte do portfólio de design e desenvolvimento web da Canedo.">
-    <meta property="og:url" content="https://canedoweb.vercel.app/paginas/kaze.html">
-    <meta property="og:image" content="https://canedoweb.vercel.app/assets/img/Frame%201%20%282%29.webp">
-    <meta property="og:image:alt" content="Projeto de site no portfólio da Canedo Web Studio">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Landing page Kaze | Portfólio Canedo">
-    <meta name="twitter:description" content="Conheça a apresentação visual do projeto de landing page Kaze, parte do portfólio de design e desenvolvimento web da Canedo.">
-    <meta name="twitter:image" content="https://canedoweb.vercel.app/assets/img/Frame%201%20%282%29.webp">
-    <meta name="theme-color" content="#07090e">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            padding: 0;
-            margin: 0;
-        }
-
-        .voltar {
-            position: fixed;
-            top: 10px;
-            left: 10px;
-        }
-
-        .voltar img {
-            transform: rotate(180deg);
-            background-color: white;
-            border-radius: 50%;
-        }
-
-        .voltar img:hover {
-            cursor: pointer;
-            transform: rotate(180deg) scale(1.1);
-            transition: transform 0.3s ease;
-        }
-
-        .imagens img {
-            width: 100%;
-        }
-    </style>
-    
+    <meta name="theme-color" content="#07090E">
+    <meta name="description" content="Kaze no Tare: site autoral para casa de ramen japonês com loader animado, carrossel interativo de cardápio, efeitos de vento e reserva.">
+    <title>Kaze no Tare | Canedo Web Studio</title>
+    <link rel="shortcut icon" href="../assets/icons/logo%20fase%201%20forma%203%20svg.svg" type="image/x-icon">
+    <link rel="preload" href="../assets/fonts/clash-display-font-1768824553-0/ClashDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="cases.css">
+    <link rel="preload" as="style" href="https://unpkg.com/kursor/dist/kursor.css" onload="this.rel='stylesheet'">
+    <script src="https://unpkg.com/kursor/dist/kursor.js" defer></script>
 </head>
+<body class="case-page">
+    <main class="case-shell">
+        <nav class="case-topbar" aria-label="Navegação do portfólio">
+            <a class="btn case-back-btn" href="../index.html#projetos">
+                <svg class="case-btn-arrow case-btn-arrow--back" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Voltar aos projetos</span>
+            </a>
+            <a class="btn case-nav-secondary" href="../projetos.html">
+                <span>Todos os projetos</span>
+                <svg class="case-btn-arrow case-btn-arrow--out" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+        </nav>
 
-<body>
-    <div class="container">
-        <div class="voltar">
-            <a href="../index.html"><img width="60" height="60"
-                    src="https://img.icons8.com/ios-filled/50/circled-right-2.png" alt="circled-right-2" /></a>
-        </div>
-        <div class="imagens">
-            <img src="../assets/img/kaze/asdads (1).webp" alt="">
-        </div>
-    </div>
+        <header class="case-intro">
+            <p class="case-category">Gastronomia &amp; Experiência Web</p>
+            <h1>Kaze no Tare</h1>
+            <p class="case-summary">Site editorial desenvolvido do zero para uma casa de ramen japonês, combinando ilustrações autorais em aquarela, animações orgânicas de pétalas ao vento, cardápio em carrossel e fluxo de reserva.</p>
+        </header>
+
+        <section class="case-visuals" aria-label="Telas do site Kaze no Tare">
+            <img class="case-visual" src="../assets/img/kaze-site/kaze-hero-desktop.png" width="1440" height="900" alt="Tela inicial real do site Kaze no Tare com a tigela de shoyu ramen, pincelada vermelha e navegação superior.">
+            <img class="case-visual" src="../assets/img/kaze/asdads (1).webp" loading="lazy" alt="Visão completa da arquitetura visual e das seções do site Kaze no Tare.">
+        </section>
+
+        <section class="case-details" aria-labelledby="case-details-title">
+            <h2 id="case-details-title">Como foi feito</h2>
+            <p class="case-summary">O desafio era traduzir a delicadeza da culinária japonesa para a web sem cair em layouts genéricos de restaurante. O site foi construído em HTML, CSS e JavaScript puros, com abertura desenhando o círculo da marca, sprites de sakura animados respeitando movimento reduzido, detalhes interativos dos pratos e formulário de reserva estruturado.</p>
+            <dl>
+                <div><dt>Tecnologias</dt><dd>HTML5, CSS3, JavaScript puro, Web Animations API e IntersectionObserver.</dd></div>
+                <div><dt>Arquitetura</dt><dd>Estrutura estática leve sem dependências externas pesadas, com configuração centralizada de canais, carrossel acessível de seis pratos, depoimentos e header inteligente ao rolar.</dd></div>
+            </dl>
+            <div class="case-actions">
+                <a class="btn btn-port" href="https://wa.link/8yxkuj" target="_blank" rel="noopener">
+                    <span>Quero um projeto assim</span>
+                    <svg class="case-btn-arrow case-btn-arrow--out" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+        </section>
+    </main>
+    <script defer src="../transicao.js"></script>
 </body>
-
 </html>

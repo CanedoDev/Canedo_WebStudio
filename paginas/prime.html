@@ -1,67 +1,58 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Landing page Prime | Portfólio Canedo</title>
-    <meta name="description" content="Veja a apresentação visual da landing page Prime no portfólio de projetos de design e desenvolvimento web da Canedo.">
-    <link rel="canonical" href="https://canedoweb.vercel.app/paginas/prime.html">
-    <meta property="og:locale" content="pt_BR">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Canedo Web Studio">
-    <meta property="og:title" content="Landing page Prime | Portfólio Canedo">
-    <meta property="og:description" content="Veja a apresentação visual da landing page Prime no portfólio de projetos de design e desenvolvimento web da Canedo.">
-    <meta property="og:url" content="https://canedoweb.vercel.app/paginas/prime.html">
-    <meta property="og:image" content="https://canedoweb.vercel.app/assets/img/Frame%201%20%284%29.webp">
-    <meta property="og:image:alt" content="Projeto de site no portfólio da Canedo Web Studio">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Landing page Prime | Portfólio Canedo">
-    <meta name="twitter:description" content="Veja a apresentação visual da landing page Prime no portfólio de projetos de design e desenvolvimento web da Canedo.">
-    <meta name="twitter:image" content="https://canedoweb.vercel.app/assets/img/Frame%201%20%284%29.webp">
-    <meta name="theme-color" content="#07090e">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            padding: 0;
-            margin: 0;
-        }
-
-        .voltar {
-            position: fixed;
-            top: 10px;
-            left: 10px;
-        }
-
-        .voltar img {
-            transform: rotate(180deg);
-            background-color: white;
-            border-radius: 50%;
-        }
-
-        .voltar img:hover {
-            cursor: pointer;
-            transform: rotate(180deg) scale(1.1);
-            transition: transform 0.3s ease;
-        }
-
-        .imagens img {
-            width: 100%;
-        }
-    </style>
-    
+    <meta name="theme-color" content="#07090E">
+    <meta name="description" content="Prime Solutions: landing page corporativa voltada a posicionamento consultivo e geração de oportunidades comerciais.">
+    <title>Prime Solutions | Canedo Web Studio</title>
+    <link rel="shortcut icon" href="../assets/icons/logo%20fase%201%20forma%203%20svg.svg" type="image/x-icon">
+    <link rel="preload" href="../assets/fonts/clash-display-font-1768824553-0/ClashDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="cases.css">
+    <link rel="preload" as="style" href="https://unpkg.com/kursor/dist/kursor.css" onload="this.rel='stylesheet'">
+    <script src="https://unpkg.com/kursor/dist/kursor.js" defer></script>
 </head>
+<body class="case-page">
+    <main class="case-shell">
+        <nav class="case-topbar" aria-label="Navegação do portfólio">
+            <a class="btn case-back-btn" href="../projetos.html">
+                <svg class="case-btn-arrow case-btn-arrow--back" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Voltar aos projetos</span>
+            </a>
+            <a class="btn case-nav-secondary" href="../index.html#projetos">
+                <span>Ir para o início</span>
+                <svg class="case-btn-arrow case-btn-arrow--out" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+        </nav>
 
-<body>
-    <div class="container">
-        <div class="voltar">
-            <a href="../index.html"><img width="60" height="60"
-                    src="https://img.icons8.com/ios-filled/50/circled-right-2.png" alt="circled-right-2" /></a>
-        </div>
-        <div class="imagens">
-            <img src="../assets/img/prime/Desktop - 1 (2).webp" alt="">
-        </div>
-    </div>
+        <header class="case-intro">
+            <p class="case-category">Landing Page Corporativa</p>
+            <h1>Prime Solutions</h1>
+            <p class="case-summary">Landing page institucional para consultoria corporativa, estruturada com linguagem limpa, credibilidade executiva e foco em transformar autoridade em pedidos de contato.</p>
+        </header>
+
+        <section class="case-visuals" aria-label="Telas da landing page Prime Solutions">
+            <img class="case-visual" src="../assets/img/hero-prime.webp" alt="Dobra inicial da landing page Prime Solutions.">
+            <img class="case-visual" src="../assets/img/prime/Desktop - 1 (2).webp" loading="lazy" alt="Apresentação completa das seções da landing page Prime Solutions.">
+        </section>
+
+        <section class="case-details" aria-labelledby="case-details-title">
+            <h2 id="case-details-title">Como foi feito</h2>
+            <p class="case-summary">Para empresas de consultoria, clareza na proposta de valor e hierarquia visual impecável definem a primeira impressão. A landing page organiza diferenciais, metodologia e provas visuais com alto contraste e chamadas diretas ao longo de toda a rolagem.</p>
+            <dl>
+                <div><dt>Tecnologias</dt><dd>Figma, HTML5, CSS3 e JavaScript.</dd></div>
+                <div><dt>Arquitetura</dt><dd>Landing page modular pensada para leitura rápida de decisores corporativos, com blocos de autoridade e pontos de conversão recorrentes.</dd></div>
+            </dl>
+            <div class="case-actions">
+                <a class="btn btn-port" href="https://wa.link/8yxkuj" target="_blank" rel="noopener">
+                    <span>Quero um projeto assim</span>
+                    <svg class="case-btn-arrow case-btn-arrow--out" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+        </section>
+    </main>
+    <script defer src="../transicao.js"></script>
 </body>
-
 </html>

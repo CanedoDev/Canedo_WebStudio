@@ -1,74 +1,70 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Galeria de hidroméis Skal | Portfólio Canedo</title>
-    <meta name="description" content="Veja o projeto de galeria de produtos para hidroméis Skal, com apresentação visual de rótulos no portfólio da Canedo.">
-    <link rel="canonical" href="https://canedoweb.vercel.app/paginas/hidromel.html">
-    <meta property="og:locale" content="pt_BR">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Canedo Web Studio">
-    <meta property="og:title" content="Galeria de hidroméis Skal | Portfólio Canedo">
-    <meta property="og:description" content="Veja o projeto de galeria de produtos para hidroméis Skal, com apresentação visual de rótulos no portfólio da Canedo.">
-    <meta property="og:url" content="https://canedoweb.vercel.app/paginas/hidromel.html">
-    <meta property="og:image" content="https://canedoweb.vercel.app/assets/img/Frame%201%20%287%29.webp">
-    <meta property="og:image:alt" content="Projeto de site no portfólio da Canedo Web Studio">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Galeria de hidroméis Skal | Portfólio Canedo">
-    <meta name="twitter:description" content="Veja o projeto de galeria de produtos para hidroméis Skal, com apresentação visual de rótulos no portfólio da Canedo.">
-    <meta name="twitter:image" content="https://canedoweb.vercel.app/assets/img/Frame%201%20%287%29.webp">
-    <meta name="theme-color" content="#07090e">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#07090E">
+    <meta name="description" content="Skal Hidromel: vitrine interativa de rótulos artesanais com slider animado, ambientação temática e foco na apresentação de cada garrafa.">
+    <title>Skal Hidromel | Canedo Web Studio</title>
+    <link rel="shortcut icon" href="../assets/icons/logo%20fase%201%20forma%203%20svg.svg" type="image/x-icon">
+    <link rel="preload" href="../assets/fonts/clash-display-font-1768824553-0/ClashDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="cases.css">
+    <link rel="preload" as="style" href="https://unpkg.com/kursor/dist/kursor.css" onload="this.rel='stylesheet'">
+    <script src="https://unpkg.com/kursor/dist/kursor.js" defer></script>
 </head>
-<body>
-    <div class="container">
-        <div class="voltar">
-            <a href="../index.html"><img width="60" height="60"
-                    src="https://img.icons8.com/ios-filled/50/circled-right-2.png" alt="circled-right-2" /></a>
-        </div>
-        <div class="textos">
-            <img src="../assets/img/hidromel/Desktop - 5.webp" alt="">
-            <h1>slider - galeria de hidroméis: hidromel skal</h1>
-            <p>Este projeto consiste em uma galeria interativa e responsiva, criada com foco em apresentar diferentes
-                rótulos de hidromel de forma visualmente atrativa. Utilizando HTML, CSS Grid e princípios de design
-                responsivo, a vitrine exibe uma coleção de garrafas personalizadas, com cada imagem representando uma
-                variação do produto.
+<body class="case-page">
+    <main class="case-shell">
+        <nav class="case-topbar" aria-label="Navegação do portfólio">
+            <a class="btn case-back-btn" href="../projetos.html">
+                <svg class="case-btn-arrow case-btn-arrow--back" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Voltar aos projetos</span>
+            </a>
+            <a class="btn case-nav-secondary" href="../index.html#projetos">
+                <span>Ir para o início</span>
+                <svg class="case-btn-arrow case-btn-arrow--out" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+        </nav>
 
-                Objetivos do projeto:
-                Apresentar de forma elegante os produtos da marca.
+        <header class="case-intro">
+            <p class="case-category">Vitrine Interativa &amp; Produto</p>
+            <h1>Skal Hidromel</h1>
+            <p class="case-summary">Galeria interativa com slider animado criada para destacar os diferentes rótulos de hidromel da Skal, adaptando paleta, atmosfera e apresentação a cada garrafa.</p>
+        </header>
 
-                Garantir que as imagens se ajustem ao tamanho do container sem distorções.
+        <section class="case-video" aria-labelledby="case-video-title">
+            <h2 id="case-video-title">Veja a interação em vídeo</h2>
+            <video controls playsinline preload="none" poster="../assets/img/hidromel/Desktop - 5.webp" aria-labelledby="case-video-title">
+                <source src="../assets/img/hidromel/Design sem nome (2).mp4" type="video/mp4">
+                <a href="../assets/img/hidromel/Design sem nome (2).mp4">Abrir o vídeo do projeto Skal Hidromel</a>
+            </video>
+        </section>
 
-                Criar uma experiência visual coesa e adaptável a qualquer tela.</p>
-            <p>Página inicial com destaques do mês animados,
+        <section class="case-visuals" aria-label="Telas dos rótulos Skal Hidromel" style="margin-top: 24px;">
+            <div class="case-gallery">
+                <img class="case-visual" src="../assets/img/hidromel/Desktop - 5.webp" loading="lazy" alt="Apresentação do rótulo principal Skal Hidromel em destaque.">
+                <img class="case-visual" src="../assets/img/hidromel/Desktop - 1.webp" loading="lazy" alt="Variação visual de rótulo na galeria interativa Skal Hidromel.">
+                <img class="case-visual" src="../assets/img/hidromel/Desktop - 6.webp" loading="lazy" alt="Tela de rótulo Red Fruits com paleta quente no slider Skal Hidromel.">
+                <img class="case-visual" src="../assets/img/hidromel/Desktop - 7.webp" loading="lazy" alt="Tela de rótulo Double Oak com ambientação escura na vitrine Skal Hidromel.">
+            </div>
+        </section>
 
-                seção de hambúrgueres organizada por categorias, design responsivo, adaptado para dispositivos
-                móveis, identidade visual forte baseada na temática artesanal, com cores escuras e destaque para o
-                amarelo
-                vibrante, tipografia personalizada que reforça o conceito da marca</p>
-            <p><strong><br>Tecnologias utilizadas:</strong></p>
-            <ul>
-                <li>Figma para prototipação de design</li>
-                <li>Wordpress Elementor</li>
-                <li>JavaScript para animações</li>
-                <li>Layout responsivo com CSS Flexbox</li>
-            </ul>
-        </div>
-        <div class="imagens">
-            <video controls width="80%">
-                    <source src="../assets/img/hidromel/Design sem nome (2).mp4" type="video/mp4">
-                    Seu navegador não suporta a tag de vídeo.
-                </video>
-            <img src="../assets/img/hidromel/Desktop - 5.webp" alt="">
-            <img src="../assets/img/hidromel/Desktop - 1.webp" alt="">
-            <img src="../assets/img/hidromel/Desktop - 6.webp" alt="">
-            <img src="../assets/img/hidromel/Desktop - 7.webp" alt="">
-            <img src="../assets/img/hidromel/Desktop - 8.webp" alt="">
-        </div>
-    </div>
+        <section class="case-details" aria-labelledby="case-details-title">
+            <h2 id="case-details-title">Como foi feito</h2>
+            <p class="case-summary">Cada garrafa da Skal tem personalidade própria de sabor e cor. A vitrine usa transições suaves de slider para trocar o protagonismo da garrafa, o fundo temático e os detalhes do rótulo sem distorções, oferecendo uma apresentação imersiva e responsiva em qualquer tela.</p>
+            <dl>
+                <div><dt>Tecnologias</dt><dd>Figma, HTML5, CSS3 (Grid e Flexbox) e JavaScript para animações do slider.</dd></div>
+                <div><dt>Arquitetura</dt><dd>Vitrine responsiva centrada no produto com troca coordenada de rótulo, tipografia e atmosfera cromática por variação.</dd></div>
+            </dl>
+            <div class="case-actions">
+                <a class="btn btn-port" href="https://wa.link/8yxkuj" target="_blank" rel="noopener">
+                    <span>Quero um projeto assim</span>
+                    <svg class="case-btn-arrow case-btn-arrow--out" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+        </section>
+    </main>
+    <script defer src="../transicao.js"></script>
 </body>
-
 </html>
