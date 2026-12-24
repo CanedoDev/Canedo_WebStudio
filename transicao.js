@@ -91,7 +91,7 @@
       </div>
     `;
 
-    document.body.appendChild(stage);
+    document.documentElement.appendChild(stage);
     return stage.querySelector('.page-curtain');
   }
 
@@ -112,31 +112,50 @@
     const curtain = ensureCurtain();
     let navigating = false;
 
-    let shouldReveal = false;
-    try {
-      shouldReveal = sessionStorage.getItem(STORAGE_KEY) === '1';
-      if (shouldReveal) sessionStorage.removeItem(STORAGE_KEY);
-    } catch (_) {}
+    function reveal() {
+      curtain.classList.remove('is-entering', 'is-covered');
+      curtain.classList.add('is-leaving');
+      const finish = () => {
+        if (curtain.classList.contains('is-leaving')) resetCurtain(curtain);
+      };
+      curtain.addEventListener('transitionend', (te) => {
+        if (te.target === curtain && te.propertyName === 'transform') finish();
+      });
+      window.setTimeout(finish, 660);
+    }
 
-    if (shouldReveal) {
+    // Só revela depois que a página está montada (e rolada até a âncora, se houver).
+    function revealWhenReady() {
+      let done = false;
+      const go = () => {
+        if (done) return;
+        done = true;
+        requestAnimationFrame(() => requestAnimationFrame(reveal));
+      };
+      if (location.hash) {
+        if (document.readyState === 'complete') go();
+        else window.addEventListener('load', () => window.setTimeout(go, 60), { once: true });
+        window.setTimeout(go, 2500);
+      } else {
+        (document.fonts ? document.fonts.ready : Promise.resolve()).then(go);
+        window.setTimeout(go, 400);
+      }
+    }
+
+    const root = document.documentElement;
+    if (root.classList.contains('curtain-arrive')) {
       curtain.classList.add('is-covered');
       void curtain.offsetHeight;
-      requestAnimationFrame(() => {
-        requestAnimationFrame(() => {
-          curtain.classList.remove('is-covered');
-          curtain.classList.add('is-leaving');
-          const finish = () => resetCurtain(curtain);
-          curtain.addEventListener('transitionend', (te) => {
-            if (te.target === curtain && te.propertyName === 'transform') finish();
-          });
-          window.setTimeout(finish, 660);
-        });
-      });
+      root.classList.remove('curtain-arrive');
+      revealWhenReady();
     }
 
     window.addEventListener('pageshow', (event) => {
       navigating = false;
-      if (event.persisted) resetCurtain(curtain);
+      if (!event.persisted) return;
+      // Voltar pelo histórico: a página restaurada ainda está coberta, então revela.
+      if (curtain.classList.contains('is-entering')) reveal();
+      else resetCurtain(curtain);
     });
 
     document.addEventListener('click', (event) => {
@@ -162,10 +181,13 @@
       if (targetUrl.origin !== location.origin) return;
       if (targetUrl.pathname === location.pathname && targetUrl.search === location.search) return;
 
+      // Só anima entre páginas que sabem receber a cortina.
+      if (!/(\/|\/index\.html|\/projetos\.html|\/paginas\/[^/]+\.html)$/.test(targetUrl.pathname)) return;
+
       event.preventDefault();
       navigating = true;
 
-      try { sessionStorage.setItem(STORAGE_KEY, '1'); } catch (_) {}
+      try { sessionStorage.setItem(STORAGE_KEY, String(Date.now())); } catch (_) {}
 
       resetCurtain(curtain);
       void curtain.offsetHeight;
