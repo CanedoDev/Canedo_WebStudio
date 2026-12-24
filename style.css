@@ -1127,7 +1127,7 @@ a.contato-btn {
 
     .sobre-txt-baixo {
         max-width: 100%;
-        text-align: left;
+        text-align: right;
     }
 
     /* PROJETOS */
@@ -1573,17 +1573,17 @@ a.contato-btn {
         display: none !important;
     }
 }
-.about-enzo{position:relative;isolation:isolate;overflow:clip;width:100%;padding:clamp(5rem,10vw,10rem) clamp(1.2rem,5vw,6rem) clamp(4rem,8vw,8rem);background:#07090e;color:#f5f2f6}.about-kicker{font-size:.78rem;letter-spacing:.16em;color:#f16aab}.about-title,.about-name{font-family:clash,sans-serif;font-weight:500;letter-spacing:-.055em;line-height:.82}.about-title{position:relative;z-index:2;margin:2rem 0 0;font-size:clamp(3.2rem,12.5vw,12rem);white-space:nowrap}.about-portrait{position:relative;width:min(45vw,460px);aspect-ratio:3/4;margin:-1.5vw auto 0;overflow:hidden;background:#17171a}.about-portrait>img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1)}.about-shutters{position:absolute;inset:0;pointer-events:none}.about-shutter{position:absolute;left:0;width:100%;height:8.34%;background-image:url('assets/img/canedo-portrait.jpg');background-size:100% 1200%;background-repeat:no-repeat;filter:grayscale(1);transition:transform .25s ease-out}.about-hint{text-align:center;margin:.8rem 0 0;font-size:.68rem;letter-spacing:.16em;color:#aaa}.about-name{position:relative;z-index:2;text-align:center;margin:0;font-size:clamp(3rem,12vw,11rem);color:rgba(248,242,247,.9);mix-blend-mode:screen}.about-copy{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,8vw,9rem);max-width:1180px;margin:clamp(3rem,7vw,7rem) auto 0}.about-lead{font-size:clamp(1.15rem,2.1vw,2rem);line-height:1.42}.about-details{font-size:1rem;line-height:1.7;color:#c5c0ca}.about-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}.about-actions .btn{border-radius:999px;border:1px solid #f16aab;padding:.8rem 1.15rem;color:#fff}@media(max-width:640px){.about-enzo{padding:5rem 1.15rem 4rem}.about-title{font-size:clamp(2.6rem,11.5vw,5rem)}.about-portrait{width:min(76vw,360px);margin-top:-.5rem}.about-name{font-size:clamp(2.8rem,12vw,5.2rem)}.about-copy{grid-template-columns:1fr;gap:1rem;margin-top:2.5rem}}@media(prefers-reduced-motion:reduce){.about-shutter{transition:none}}
+.about-enzo{position:relative;isolation:isolate;overflow:clip;width:100%;padding:clamp(5rem,10vw,10rem) clamp(1.2rem,5vw,6rem) clamp(4rem,8vw,8rem);background:#07090e;color:#f5f2f6}.about-title,.about-name{font-family:clash,sans-serif;font-weight:500;letter-spacing:-.055em;line-height:.82}.about-title{position:relative;z-index:2;margin:2rem 0 0;font-size:90px;font-weight:400;letter-spacing:normal;line-height:1.04;white-space:nowrap}.about-title-arrow{display:inline-block;width:.75em;height:.75em;margin-right:.18em;vertical-align:baseline}.about-portrait{position:relative;width:min(45vw,460px);aspect-ratio:1/1;margin:1rem auto 0;overflow:hidden;background:#17171a}.about-portrait>img{display:block;width:100%;height:100%;object-fit:cover;filter:none}.about-shutters{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}.about-shutter{position:absolute;left:0;width:100%;height:8.4%;background:#17171a;will-change:transform}.about-name{position:relative;z-index:2;text-align:center;margin:0;font-size:clamp(3rem,12vw,11rem);color:rgba(248,242,247,.9);mix-blend-mode:screen}.about-copy{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,8vw,9rem);max-width:1180px;margin:clamp(3rem,7vw,7rem) auto 0}.about-lead{font-size:clamp(1.15rem,2.1vw,2rem);line-height:1.42}.about-details{font-size:1rem;line-height:1.7;color:#c5c0ca}.about-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}.about-actions .btn{border-radius:999px;border:1px solid #f16aab;padding:.8rem 1.15rem;color:#fff}@media(max-width:640px){.about-enzo{padding:5rem 1.15rem 4rem}.about-portrait{width:min(76vw,360px);margin-top:.75rem}.about-name{font-size:clamp(2.8rem,12vw,5.2rem)}.about-copy{grid-template-columns:1fr;gap:1rem;margin-top:2.5rem}}
 
-@media(max-width:640px){.about-enzo.is-english .about-title,.about-enzo.is-english .about-title{font-size:clamp(1.25rem,5.2vw,3.1rem);letter-spacing:-.065em}}
 
 html,body{overflow-x:clip}
 
 
 .nav-menu h3{margin:20px 0 40px}
 
+/* Sobre mim: retrato, nome e título na escala dos demais h2 */
 .about-portrait>img{opacity:0}.about-shutter{will-change:transform}.about-name{position:absolute;inset-inline:0;bottom:-.05em;margin:0;pointer-events:none}.about-portrait{isolation:isolate}.about-portrait .about-shutters{z-index:1}.about-portrait .about-name{z-index:2}
-@media(max-width:640px){.about-enzo.is-english .about-title{font-size:clamp(1.25rem,5.2vw,3.1rem);letter-spacing:-.065em}}
-
-
-@media(min-width:641px){.about-enzo.is-english .about-title{font-size:clamp(3rem,6.5vw,6rem);letter-spacing:-.065em}}
+.about-portrait{overflow:visible}.about-portrait>img{opacity:1}.about-name{inset-inline:auto;left:50%;bottom:0;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 2.3rem);white-space:nowrap;font-size:clamp(2rem,7vw,6rem)}
+@media(max-width:640px){.about-name{font-size:clamp(1.8rem,7vw,3rem)}}
+@media(max-width:768px){.about-title{font-size:40px}}
+@media(max-width:640px){.about-enzo.is-english .about-title{font-size:min(40px,6vw);letter-spacing:-.04em}}
